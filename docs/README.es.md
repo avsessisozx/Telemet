@@ -4,7 +4,7 @@
 
 <p align="center"><b>Telemetría GPS gratuita para cámaras DJI Osmo Action. Usa tu teléfono Android en lugar del mando GPS Bluetooth de DJI.</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ Comparte la ruta desde **Mis rutas** al ordenador → abre el vídeo en DJI Stud
 
 ---
 
-Cámaras compatibles, sensores, preguntas frecuentes y detalles técnicos: [página principal en inglés](../README.md).
+Cámaras compatibles, sensores, preguntas frecuentes y detalles técnicos: [página principal en inglés](README.en.md).
 
 Licencia MIT. Este proyecto no está afiliado a DJI. DJI, Osmo y Osmo Action son marcas de SZ DJI Technology Co., Ltd.

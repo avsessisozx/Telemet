@@ -4,7 +4,7 @@
 
 <p align="center"><b>Telemetria GPS gratuita per fotocamere DJI Osmo Action. Usa il telefono Android al posto del telecomando GPS Bluetooth DJI.</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · **Italiano** · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Italiano</b> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ Condividi il giro da **I miei giri** sul computer → apri il video in DJI Studi
 
 ---
 
-Fotocamere supportate, sensori, FAQ e dettagli tecnici: [pagina principale in inglese](../README.md).
+Fotocamere supportate, sensori, FAQ e dettagli tecnici: [pagina principale in inglese](README.en.md).
 
 Licenza MIT. Questo progetto non è affiliato a DJI. DJI, Osmo e Osmo Action sono marchi di SZ DJI Technology Co., Ltd.

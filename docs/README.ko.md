@@ -4,7 +4,7 @@
 
 <p align="center"><b>DJI Osmo Action 카메라용 무료 GPS 텔레메트리. DJI GPS 블루투스 리모컨 대신 안드로이드 휴대폰을 사용하세요.</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ DJI Osmo Action 카메라는 DJI **GPS 블루투스 리모컨**이 연결되어 
 
 ---
 
-지원 카메라, 센서, FAQ, 기술 정보는 [영어 메인 페이지](../README.md)를 참고하세요.
+지원 카메라, 센서, FAQ, 기술 정보는 [영어 메인 페이지](README.en.md)를 참고하세요.
 
 MIT 라이선스. 이 프로젝트는 DJI와 관련이 없습니다. DJI, Osmo, Osmo Action은 SZ DJI Technology Co., Ltd.의 상표입니다.

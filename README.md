@@ -4,7 +4,7 @@
 
 <p align="center"><b>DJI Osmo Action kameralar için ücretsiz GPS telemetrisi. DJI GPS Bluetooth kumandası yerine Android telefonunu kullan.</b></p>
 
-<p align="center">[English](docs/README.en.md) · **Türkçe** · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Italiano](docs/README.it.md) · [Deutsch](docs/README.de.md) · [Português](docs/README.pt-BR.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Русский](docs/README.ru.md) · [العربية](docs/README.ar.md)</p>
+<p align="center"><a href="docs/README.en.md">English</a> · <b>Türkçe</b> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.it.md">Italiano</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.pt-BR.md">Português</a> · <a href="docs/README.zh-CN.md">简体中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.ar.md">العربية</a></p>
 
 ---
 

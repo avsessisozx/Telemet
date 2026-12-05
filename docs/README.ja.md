@@ -4,7 +4,7 @@
 
 <p align="center"><b>DJI Osmo Action カメラ向けの無料 GPS テレメトリー。DJI GPS Bluetooth リモコンの代わりに Android スマホを使えます。</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ DJI Osmo Action カメラは、DJI の **GPS Bluetooth リモコン**が接続�
 
 ---
 
-対応カメラ、センサー、FAQ、技術的な詳細は[英語のメインページ](../README.md)をご覧ください。
+対応カメラ、センサー、FAQ、技術的な詳細は[英語のメインページ](README.en.md)をご覧ください。
 
 MIT ライセンス。本プロジェクトは DJI とは無関係です。DJI、Osmo、Osmo Action は SZ DJI Technology Co., Ltd. の商標です。
