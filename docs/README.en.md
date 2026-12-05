@@ -46,7 +46,7 @@ Built for motorcycle riders, but works the same on a bicycle, in a car or on foo
 - 🗂️ **Every ride saved separately** — "My rides" lists each ride grouped by day with distance, duration, max/avg speed and climb
 - 🗺️ **Ride details** — tap a ride to see its route, speed, altitude and lean charts; rename, share or delete it
 - ⚙️ **Settings** — km or miles, camera pairing reset, permission status, log, backup and restore, update check
-- 🛟 **Safe reset** — "Clear all data" backs up first and can be restored in one tap; ride files are never deleted
+- 🔄 **Safe reset** — "Clear all data" backs up first and can be restored in one tap; ride files are never deleted
 - 💾 **FIT + GPX backup of every ride** — import the FIT file in DJI Studio (Dashboard → Data source → Import FIT file) if the camera missed data
 - 🏍️ **Lean angle and G-force** — calculated from the phone's gyroscope and GPS, independent of how the phone is mounted; written to the FIT file
 - 🎞️ **Match with camera videos** — the camera splits long recordings into parts; pick the parts (or share them to Telemet from your gallery) and get a FIT + GPX for each part, or one merged file. Start times are matched automatically, with a seconds offset if needed

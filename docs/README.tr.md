@@ -17,7 +17,7 @@ DJI Osmo Action kameralar videoya hız, rota ve yükseklik verisini ancak DJI'ni
 - 🗂️ **Her sürüş ayrı:** Sürüşlerim ekranında sürüşler güne göre gruplu; mesafe, süre, en yüksek/ortalama hız, tırmanış
 - 🗺️ **Sürüş ayrıntısı:** sürüşe dokununca rota, hız, yükseklik ve yatış grafikleri; yeniden adlandır, paylaş, sil
 - ⚙️ **Ayarlar:** km ya da mil, kamera eşleşmesini sıfırlama, izin durumu, günlük, yedek alma ve geri yükleme, güncelleme kontrolü
-- 🛟 **Güvenli sıfırlama:** "Tüm verileri temizle" önce yedek alır, tek dokunuşla geri yüklenir; sürüş dosyaları silinmez
+- 🔄 **Güvenli sıfırlama:** "Tüm verileri temizle" önce yedek alır, tek dokunuşla geri yüklenir; sürüş dosyaları silinmez
 - 💾 **Her sürüşün FIT + GPX yedeği:** kamera veriyi kaçırırsa FIT'i DJI Studio'ya aktar
 - 🏍️ **Yatış açısı ve G kuvveti:** jiroskop ve GPS'ten hesaplanır, telefonun nasıl takıldığından bağımsızdır; FIT'e yazılır
 - 🎞️ **Videolarla eşleştirme:** kamera uzun kayıtları parçalara böler; parçaları seçin (ya da galeriden Telemet'e paylaşın), her parça için ayrı FIT + GPX ya da hepsi için tek dosya alın. Başlangıç saatleri otomatik eşleşir, gerekirse saniye kaydırılır
