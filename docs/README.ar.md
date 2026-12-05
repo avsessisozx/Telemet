@@ -6,7 +6,7 @@
 
 <p align="center"><b>قياسات GPS مجانية لكاميرات DJI Osmo Action. استخدم هاتف أندرويد بدلًا من جهاز التحكم GPS بالبلوتوث من DJI.</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · **العربية**</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <b>العربية</b></p>
 
 ---
 
@@ -51,7 +51,7 @@
 
 ---
 
-للكاميرات المدعومة والمستشعرات والأسئلة الشائعة والتفاصيل التقنية راجع [الصفحة الرئيسية بالإنجليزية](../README.md).
+للكاميرات المدعومة والمستشعرات والأسئلة الشائعة والتفاصيل التقنية راجع [الصفحة الرئيسية بالإنجليزية](README.en.md).
 
 ترخيص MIT. هذا المشروع غير تابع لشركة DJI. إن DJI وOsmo وOsmo Action علامات تجارية لشركة SZ DJI Technology Co., Ltd.
 

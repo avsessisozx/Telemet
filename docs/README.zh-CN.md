@@ -4,7 +4,7 @@
 
 <p align="center"><b>为 DJI Osmo Action 相机提供免费的 GPS 数据。用安卓手机代替 DJI GPS 蓝牙遥控器。</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ DJI Osmo Action 相机只有在连接 DJI **GPS 蓝牙遥控器**时，才会把
 
 ---
 
-支持的相机、传感器、常见问题和技术细节请见[英文主页](../README.md)。
+支持的相机、传感器、常见问题和技术细节请见[英文主页](README.en.md)。
 
 MIT 许可证。本项目与 DJI 无关。DJI、Osmo 和 Osmo Action 是深圳市大疆创新科技有限公司的商标。

@@ -4,7 +4,7 @@
 
 <p align="center"><b>Kostenlose GPS-Telemetrie für DJI Osmo Action Kameras. Nutze dein Android-Handy statt der DJI GPS-Bluetooth-Fernbedienung.</b></p>
 
-<p align="center">[English](../README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Deutsch** · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <a href="../README.md">Türkçe</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <b>Deutsch</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -49,6 +49,6 @@ Fahrt aus **Meine Fahrten** auf den Computer teilen → Video in DJI Studio öff
 
 ---
 
-Unterstützte Kameras, Sensoren, FAQ und technische Details: [englische Hauptseite](../README.md).
+Unterstützte Kameras, Sensoren, FAQ und technische Details: [englische Hauptseite](README.en.md).
 
 MIT-Lizenz. Dieses Projekt steht in keiner Verbindung zu DJI. DJI, Osmo und Osmo Action sind Marken von SZ DJI Technology Co., Ltd.

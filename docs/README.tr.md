@@ -4,7 +4,7 @@
 
 <p align="center"><b>DJI Osmo Action kameralar için ücretsiz GPS telemetrisi. DJI GPS Bluetooth kumandası yerine Android telefonunu kullan.</b></p>
 
-<p align="center">[English](../README.md) · **Türkçe** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [العربية](README.ar.md)</p>
+<p align="center"><a href="README.en.md">English</a> · <b>Türkçe</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a></p>
 
 ---
 
@@ -17,7 +17,7 @@ DJI Osmo Action kameralar videoya hız, rota ve yükseklik verisini ancak DJI'ni
 - 🗂️ **Her sürüş ayrı:** Sürüşlerim ekranında sürüşler güne göre gruplu; mesafe, süre, en yüksek/ortalama hız, tırmanış
 - 🗺️ **Sürüş ayrıntısı:** sürüşe dokununca rota, hız, yükseklik ve yatış grafikleri; yeniden adlandır, paylaş, sil
 - ⚙️ **Ayarlar:** km ya da mil, kamera eşleşmesini sıfırlama, izin durumu, günlük, yedek alma ve geri yükleme, güncelleme kontrolü
-- 🛟 **Güvenli sıfırlama:** "Tüm verileri temizle" önce yedek alır, tek dokunuşla geri yüklenir; sürüş dosyaları silinmez
+- 🔄 **Güvenli sıfırlama:** "Tüm verileri temizle" önce yedek alır, tek dokunuşla geri yüklenir; sürüş dosyaları silinmez
 - 💾 **Her sürüşün FIT + GPX yedeği:** kamera veriyi kaçırırsa FIT'i DJI Studio'ya aktar
 - 🏍️ **Yatış açısı ve G kuvveti:** jiroskop ve GPS'ten hesaplanır, telefonun nasıl takıldığından bağımsızdır; FIT'e yazılır
 - 🎞️ **Videolarla eşleştirme:** kamera uzun kayıtları parçalara böler; parçaları seçin (ya da galeriden Telemet'e paylaşın), her parça için ayrı FIT + GPX ya da hepsi için tek dosya alın. Başlangıç saatleri otomatik eşleşir, gerekirse saniye kaydırılır
@@ -52,6 +52,6 @@ Sürüşü **Sürüşlerim**'den bilgisayara paylaş → DJI Studio'da videoyu a
 
 ---
 
-Kamera listesi, sensörler, SSS, sorun giderme ve teknik ayrıntılar için [İngilizce ana sayfaya](../README.md) bak.
+Kamera listesi, sensörler, SSS, sorun giderme ve teknik ayrıntılar için [İngilizce ana sayfaya](README.en.md) bak.
 
 MIT lisansı. Bu proje DJI ile bağlantılı değildir. DJI, Osmo ve Osmo Action, SZ DJI Technology Co., Ltd. şirketinin ticari markalarıdır.
