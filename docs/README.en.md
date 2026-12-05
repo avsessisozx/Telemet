@@ -165,3 +165,4 @@ App texts live in `app/src/main/res/values-*/strings.xml`. Corrections from nati
 MIT. The DJI R SDK protocol is subject to DJI's [end user license agreement](https://developer.dji.com/policies/eula/). This project is not affiliated with or endorsed by DJI. DJI, Osmo and Osmo Action are trademarks of SZ DJI Technology Co., Ltd.
 
 <sub>Keywords: DJI Osmo Action 4 GPS, Osmo Action 5 Pro GPS, DJI GPS Bluetooth Remote alternative, DJI Mimo dashboard, DJI Studio telemetry, GPS overlay, speed overlay, motorcycle telemetry, lean angle app, FIT file, GPX, action camera telemetry, Android</sub>
+
