@@ -1,0 +1,179 @@
+12-06 00:14:47.402  5118  5136 I TestRunner: started: t12_newSettings(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:47.403   523   755 W InputManager-JNI: Input channel object '47506f4 io.github.avsessisozx.telemet/io.github.avsessisozx.telemet.ui.VideoSyncActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:47.617   523   755 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-06 00:14:47.621   523   540 I ActivityManager: Broadcast completed: result=0
+12-06 00:14:47.630   837   910 D SplashScreenView: Build android.window.SplashScreenView{b921cf5 V.E...... ......ID 0,0-0,0}
+12-06 00:14:47.630   837   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-06 00:14:47.630   837   910 D SplashScreenView: Branding: view: android.view.View{c872a8a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 00:14:47.657   837   837 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-06 00:14:47.679  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: PRE_ON_CREATE
+12-06 00:14:47.704   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:47.787  1105  1888 D EGL_emulation: app_time_stats: avg=121.61ms min=27.33ms max=316.51ms count=10
+12-06 00:14:48.105  5118  5118 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-06 00:14:48.207  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: CREATED
+12-06 00:14:48.212   983  8128 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-06 00:14:48.215  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: STARTED
+12-06 00:14:48.217  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: RESUMED
+12-06 00:14:48.221   837   916 D EGL_emulation: app_time_stats: avg=30677.34ms min=30677.34ms max=30677.34ms count=1
+12-06 00:14:48.332  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+12-06 00:14:48.333  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741825
+12-06 00:14:48.335  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741826
+12-06 00:14:48.336  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741827
+12-06 00:14:48.337  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741828
+12-06 00:14:48.339  5118  5118 D AutofillManager: notifyViewEnteredForFillDialog:1073741829
+12-06 00:14:48.349   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:48.351   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:48.351   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:48.351   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:48.428   523   540 W ziparchive: Unable to open '/data/app/~~koBTs4CbwV5Xd9dNJP40iA==/io.github.avsessisozx.telemet-GgW56uWej4vVvseyXDcNkA==/base.dm': No such file or directory
+12-06 00:14:48.431   523   540 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.MainActivity for user 0: +796ms
+12-06 00:14:48.444   523   755 I ImeTracker: io.github.avsessisozx.telemet:5655a113: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-06 00:14:48.444   523   755 I ImeTracker: io.github.avsessisozx.telemet:5655a113: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:48.455   837   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@da462c4
+12-06 00:14:48.455  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-06 00:14:48.456  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 00:14:48.456  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-06 00:14:48.456  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 00:14:48.456  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 00:14:48.482   523  1746 W InputManager-JNI: Input channel object '95bed3a Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-06 00:14:48.599   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:48.617  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:3eabe10: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:48.617  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:3eabe10: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-06 00:14:48.618  1809  3252 I PBSessionCacheImpl: Deleted sessionId[7957862654428135] from persistence.
+12-06 00:14:48.619   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:48.619   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:48.619   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:48.667  1105  2392 D OneSearchSuggestProvider: Shut down the binder channel
+12-06 00:14:48.671  1809  2886 I A       : Using proto config with mendel
+12-06 00:14:48.673  1809  2886 I A       : Using proto config with mendel
+12-06 00:14:48.674  1809  2886 W SearchServiceCore: Abort, client detached.
+12-06 00:14:48.675  1809  2886 I MicroDetectionState: Should stop hotword detection immediately - true
+12-06 00:14:48.677  1809  2886 I A       : Using proto config with mendel
+12-06 00:14:48.677  1809  2886 I A       : Using proto config with mendel
+12-06 00:14:48.678  1105  2235 I IPCThreadState: oneway function results for code 2 on binder at 0x7ecf4ff878f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-06 00:14:48.695  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:48.695  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:48.695  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-06 00:14:48.840  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "setting_mimo_extras"
+12-06 00:14:48.845  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "setting_mimo_extras"
+12-06 00:14:48.849  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:48.851  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "setting_mimo_extras"
+12-06 00:14:48.855  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.5, y[0]=936.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=293299, downTime=293299, deviceId=-1, source=0x1002, displayId=0, eventId=-399576990 }
+12-06 00:14:48.896  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.5, y[0]=936.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=293340, downTime=293299, deviceId=-1, source=0x1002, displayId=0, eventId=-369619151 }
+12-06 00:14:48.917   399  5290 D audioserver: FGS Logger Transaction failed
+12-06 00:14:48.917   399  5290 D audioserver: -129
+12-06 00:14:48.919   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(15)
+12-06 00:14:48.969   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(33)
+12-06 00:14:49.127   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:49.127   399   497 D audioserver: -129
+12-06 00:14:49.346   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:49.348   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:49.348   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:49.348   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:49.380  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "setting_auto_record"
+12-06 00:14:49.383  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:49.386  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "setting_auto_record"
+12-06 00:14:49.390  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2008.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=293834, downTime=293834, deviceId=-1, source=0x1002, displayId=0, eventId=-961882560 }
+12-06 00:14:49.432  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2008.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=293876, downTime=293834, deviceId=-1, source=0x1002, displayId=0, eventId=-849007910 }
+12-06 00:14:49.450   399  5290 D audioserver: FGS Logger Transaction failed
+12-06 00:14:49.450   399  5290 D audioserver: -129
+12-06 00:14:49.451  5118  5118 I Telemet : Automatic recording on
+12-06 00:14:49.498  5118  5258 D EGL_emulation: app_time_stats: avg=94.41ms min=28.78ms max=284.81ms count=11
+12-06 00:14:49.654   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:49.657   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:49.657   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:49.657   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:49.746   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:49.746   399   497 D audioserver: -129
+12-06 00:14:50.034   480   835 D BufferPoolAccessor2.0: bufferpool2 0x7b31a09a2188 : 0(0 size) total buffers - 0(0 size) used buffers - 149/151 (recycle/alloc) - 3/150 (fetch/transfer)
+12-06 00:14:50.034   480   835 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-06 00:14:50.308  1662  1868 D PickerSyncController: syncAllMedia
+12-06 00:14:50.308  1662  1868 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-06 00:14:50.308  1662  1868 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-06 00:14:50.311  1662  1868 D PickerSyncController:    Latest ID/Gen=1407:6a54cbf0-045c-474b-9dc7-4516679fd948:external_primary/146
+12-06 00:14:50.311  1662  1868 D PickerSyncController:    Cached ID/Gen=1407:6a54cbf0-045c-474b-9dc7-4516679fd948:external_primary/118
+12-06 00:14:50.311  1662  1868 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=118, latest=Bundle[{last_media_sync_generation=146, media_collection_id=1407:6a54cbf0-045c-474b-9dc7-4516679fd948:external_primary}]}
+12-06 00:14:50.311  1662  1868 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-06 00:14:50.312  1662  1868 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=118}]. Result count: 1. Cursor count: 1
+12-06 00:14:50.312  1662  1868 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-06 00:14:50.313  1662  1868 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=118}]. Result count: 0. Cursor count: 0
+12-06 00:14:50.313  1662  1868 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-06 00:14:50.313  1662  1868 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-06 00:14:50.313  1662  1868 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-06 00:14:50.313  1662  1868 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-06 00:14:50.313  1662  1868 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-06 00:14:50.313  1662  1868 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-06 00:14:50.313  1662  1868 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-06 00:14:50.314  1662  1868 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-06 00:14:50.314  1662  1868 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-06 00:14:50.314  1662  1868 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-06 00:14:50.346   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:50.349   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:50.349   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:50.349   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:50.547  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-06 00:14:50.548  6420  6420 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.service.START pkg=com.google.android.gms }
+12-06 00:14:50.631   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:50.633   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:50.633   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:50.633   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:51.100  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:51.126  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 295 [CONTEXT service_id=218 ]
+12-06 00:14:51.131  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 295 [CONTEXT service_id=218 ]
+12-06 00:14:51.146   523   755 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-06 00:14:51.149   837   837 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-06 00:14:51.150   523   540 I ActivityManager: Broadcast completed: result=0
+12-06 00:14:51.158   837   910 D SplashScreenView: Build android.window.SplashScreenView{7ea35dd V.E...... ......ID 0,0-0,0}
+12-06 00:14:51.158   837   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-06 00:14:51.158   837   910 D SplashScreenView: Branding: view: android.view.View{1107552 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 00:14:51.162  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: PAUSED
+12-06 00:14:51.181   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:51.190  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@b106813 in: PRE_ON_CREATE
+12-06 00:14:51.276   837   916 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-06 00:14:51.339  5118  5118 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-06 00:14:51.358   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:51.360   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:51.360   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:51.360   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:51.367   837   916 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-06 00:14:51.457  5118  5125 I ssisozx.telemet: Background young concurrent copying GC freed 20782(949KB) AllocSpace objects, 43(2336KB) LOS objects, 35% free, 5496KB/8489KB, paused 44us,39us total 148.650ms
+12-06 00:14:51.560  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@b106813 in: CREATED
+12-06 00:14:51.568  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@b106813 in: STARTED
+12-06 00:14:51.598  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@b106813 in: RESUMED
+12-06 00:14:51.653   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:14:51.674   983  8128 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:14:51.674   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:14:51.674   983  8128 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:14:51.751   523   540 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.MainActivity for user 0: +598ms
+12-06 00:14:51.794   837   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6d952d9
+12-06 00:14:51.796   523  1783 W InputManager-JNI: Input channel object '5cda1c Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-06 00:14:51.836  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: STOPPED
+12-06 00:14:51.837  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@11758a9 in: DESTROYED
+12-06 00:14:51.837  5118  5118 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d521126
+12-06 00:14:51.847   523   755 W InputManager-JNI: Input channel object 'c8017db io.github.avsessisozx.telemet/io.github.avsessisozx.telemet.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:51.854   523   755 I ImeTracker: io.github.avsessisozx.telemet:4bef79c2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-06 00:14:51.854   523   755 I ImeTracker: io.github.avsessisozx.telemet:4bef79c2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:51.857  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-06 00:14:51.858  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 00:14:51.859  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-06 00:14:51.859  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 00:14:51.860  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 00:14:51.882   983  8128 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-06 00:14:51.883   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@6ac6a10
+12-06 00:14:51.883   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@81a3909
+12-06 00:14:52.011   837   916 D EGL_emulation: app_time_stats: avg=1894.64ms min=32.73ms max=3756.55ms count=2
+12-06 00:14:52.118   837   837 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-06 00:14:52.364  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "match_videos"
+12-06 00:14:52.575   343  1811 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3091008
+12-06 00:14:53.088  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:53.088  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:53.088  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:53.088  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:53.088  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:53.088  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:53.088  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:53.088  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:53.088  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:53.088  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:53.223  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:53.230  5118  5136 I TestRunner: finished: t12_newSettings(io.github.avsessisozx.telemet.UiFlowTest)

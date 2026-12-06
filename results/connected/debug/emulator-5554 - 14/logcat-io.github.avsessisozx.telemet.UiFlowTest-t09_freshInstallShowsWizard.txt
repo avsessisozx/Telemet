@@ -1,0 +1,47 @@
+12-06 00:14:17.401  5118  5136 I TestRunner: started: t09_freshInstallShowsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:17.512  1105  1888 D EGL_emulation: app_time_stats: avg=311.92ms min=136.14ms max=760.08ms count=5
+12-06 00:14:17.513  1105  1105 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-06 00:14:17.531   523  1871 W InputManager-JNI: Input channel object '71b32c8 io.github.avsessisozx.telemet/io.github.avsessisozx.telemet.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:17.543   837   916 D EGL_emulation: app_time_stats: avg=1629.32ms min=1.68ms max=3256.97ms count=2
+12-06 00:14:17.562  1105  1128 I OpenGLRenderer: Davey! duration=823ms; Flags=0, FrameTimelineVsyncId=25309, IntendedVsync=260974648723, Vsync=261024648721, InputEventId=0, HandleInputStart=261037102585, AnimationStart=261037103645, PerformTraversalsStart=261037800616, DrawStart=261037875709, FrameDeadline=261274648711, FrameInterval=261037091708, FrameStartTime=16666666, SyncQueued=261038049118, SyncStart=261197897861, IssueDrawCommandsStart=261199176155, SwapBuffers=261851693629, FrameCompleted=261957946083, DequeueBufferDuration=6616, QueueBufferDuration=939546, GpuCompleted=261957795004, SwapBuffersCompleted=261957946083, DisplayPresentTime=-11708475988613325, CommandSubmissionCompleted=261851693629,
+12-06 00:14:17.654   523  1871 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-06 00:14:17.661   837   837 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-06 00:14:17.665   523   540 I ActivityManager: Broadcast completed: result=0
+12-06 00:14:17.690   837   910 D SplashScreenView: Build android.window.SplashScreenView{48a8410 V.E...... ......ID 0,0-0,0}
+12-06 00:14:17.690   837   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-06 00:14:17.690   837   910 D SplashScreenView: Branding: view: android.view.View{7974b09 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 00:14:17.719   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:17.776  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@6d8b83c in: PRE_ON_CREATE
+12-06 00:14:17.796  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@6d8b83c in: CREATED
+12-06 00:14:17.809  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.OnboardingActivity@518ce35 in: PRE_ON_CREATE
+12-06 00:14:17.838  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.OnboardingActivity@518ce35 in: CREATED
+12-06 00:14:17.839  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.OnboardingActivity@518ce35 in: STARTED
+12-06 00:14:17.962  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.OnboardingActivity@518ce35 in: RESUMED
+12-06 00:14:18.219   402   571 E IPCThreadState: binder thread pool (4 threads) starved for 103 ms
+12-06 00:14:18.227   523   544 W system_server: Long monitor contention with owner binder:523_18 (2219) at android.window.TaskSnapshot com.android.server.wm.ActivityTaskManagerService.takeTaskSnapshot(int, boolean)(ActivityTaskManagerService.java:3820) waiters=0 in void com.android.server.wm.WindowAnimator.lambda$new$1(long) for 111ms
+12-06 00:14:18.499  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@6d8b83c in: DESTROYED
+12-06 00:14:18.507  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:18.507  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:18.507  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-06 00:14:18.513   523   540 W ziparchive: Unable to open '/data/app/~~koBTs4CbwV5Xd9dNJP40iA==/io.github.avsessisozx.telemet-GgW56uWej4vVvseyXDcNkA==/base.dm': No such file or directory
+12-06 00:14:18.526  1105  2392 D OneSearchSuggestProvider: Shut down the binder channel
+12-06 00:14:18.527  1105  2352 I IPCThreadState: oneway function results for code 2 on binder at 0x7ecf4ff93aa0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-06 00:14:18.528  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:42aab463: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:18.537   523   540 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.OnboardingActivity for user 0: +783ms
+12-06 00:14:18.545   523  2219 I ImeTracker: com.google.android.apps.nexuslauncher:42aab463: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:18.567   523  2220 I ImeTracker: io.github.avsessisozx.telemet:6f6ef26c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-06 00:14:18.567   523  2220 I ImeTracker: io.github.avsessisozx.telemet:6f6ef26c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:18.568  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-06 00:14:18.568  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 00:14:18.569  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-06 00:14:18.569  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 00:14:18.569  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 00:14:18.573   837   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@37bd13c
+12-06 00:14:18.576   523  2219 W InputManager-JNI: Input channel object 'f8a0883 Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-06 00:14:18.582  1809  3294 I PBSessionCacheImpl: Deleted sessionId[7957862654428133] from persistence.
+12-06 00:14:18.601  1809  2886 W SearchServiceCore: Abort, client detached.
+12-06 00:14:18.896  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Welcome to Telemet"
+12-06 00:14:19.676  5118  5258 D EGL_emulation: app_time_stats: avg=309.39ms min=11.75ms max=979.56ms count=4
+12-06 00:14:19.872  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:20.022  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 264 [CONTEXT service_id=218 ]
+12-06 00:14:20.025  5118  5136 I TestRunner: finished: t09_freshInstallShowsWizard(io.github.avsessisozx.telemet.UiFlowTest)

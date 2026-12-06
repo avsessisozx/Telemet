@@ -1,0 +1,1290 @@
+12-06 00:14:54.666  5118  5136 I TestRunner: started: t13_gpsIssueWarning(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:54.721   523  2221 W InputManager-JNI: Input channel object '9b17852 io.github.avsessisozx.telemet/io.github.avsessisozx.telemet.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:54.783  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.867  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.892  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.906  3175  3175 W binder:3175_B: type=1400 audit(0.0:207): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-06 00:14:54.914  3175  8170 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-06 00:14:54.926  3175  8170 W libc    : Access denied finding property "service.adb.tls.port"
+12-06 00:14:54.927  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.914  3175  3175 W binder:3175_B: type=1400 audit(0.0:208): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-06 00:14:54.932   337  8193 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-06 00:14:54.934  3175  8170 D TrafficStats: tagSocket(116) with statsTag=0x1809, statsUid=-1
+12-06 00:14:54.947  6420  6460 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-06 00:14:54.950   337  8197 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-06 00:14:54.950  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.950   337  8200 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:14:54.950   337  8200 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acdfd614430
+12-06 00:14:54.950   337  8200 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-06 00:14:54.951   337  8199 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:14:54.951   337  8199 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acd0d613c10
+12-06 00:14:54.951   337  8199 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-06 00:14:54.953  6420  6704 D TrafficStats: tagSocket(81) with statsTag=0x401, statsUid=10131
+12-06 00:14:54.972  5118  5136 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-06 00:14:54.990   523   532 I system_server: NativeAlloc concurrent copying GC freed 660733(23MB) AllocSpace objects, 19(380KB) LOS objects, 47% free, 26MB/50MB, paused 186us,49us total 222.449ms
+12-06 00:14:54.997  6420  6460 W GLSUser : [AppCertManager] Exception while requesting key:
+12-06 00:14:54.997  6420  6460 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:14:54.997  6420  6460 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	... 6 more
+12-06 00:14:54.997  6420  6460 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:14:54.997  6420  6460 W GLSUser : 	... 9 more
+12-06 00:14:55.009  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 1156 uptime_millis: 1156 exec_start_elapsed_seconds: 298 [CONTEXT service_id=218 ]
+12-06 00:14:55.045  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:14:55.046  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:14:55.046  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:14:55.047  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:14:55.049  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:14:55.055  6479  8242 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:14:55.056  6479  8242 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:14:55.058  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.059  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.060  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.062  6420  8241 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:55.063  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.064  6420  8169 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:55.065  6420  6639 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:55.065  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.066  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:14:55.066  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.067  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.068  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.068  6479  8242 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:14:55.069  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.069  6479  8242 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:14:55.069  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.069  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.070  6420  6639 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-06 00:14:55.071  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.071  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.071  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.072  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.074  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.075  6420  6639 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-06 00:14:55.075  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.076  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.093  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:14:55.097  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:14:55.097  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:14:55.101  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:14:55.101  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:14:55.104  6479  8242 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:14:55.104  6479  8242 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:14:55.106  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.106  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.107  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.107  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.108  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.108  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:14:55.108  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.109  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.109  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.109  6479  8242 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:14:55.109  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.110  6479  8242 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:14:55.110  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.110  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.111  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.111  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.112  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.112  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.112  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.114  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:14:55.116  6420  8241 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:55.119   837   837 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-06 00:14:55.121  6479  8242 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:14:55.125  6420  8262 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:55.125   523   537 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-06 00:14:55.128   837   837 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-06 00:14:55.129   523   540 I ActivityManager: Broadcast completed: result=0
+12-06 00:14:55.144   837   910 D SplashScreenView: Build android.window.SplashScreenView{ba1743c V.E...... ......ID 0,0-0,0}
+12-06 00:14:55.144   837   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-06 00:14:55.144   837   910 D SplashScreenView: Branding: view: android.view.View{790f5c5 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 00:14:55.156  6420  8255 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:14:55.157  6420  8255 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:14:55.170  6420  8255 I GCoreUlr: Unbound from all signal providers.
+12-06 00:14:55.171  6420  8255 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:14:55.175  6420  8255 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:14:55.177  6420  8255 I GCoreUlr: Unbound from all signal providers.
+12-06 00:14:55.196   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:55.239  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@3f54551 in: PRE_ON_CREATE
+12-06 00:14:55.299  1105  1888 D EGL_emulation: app_time_stats: avg=236.88ms min=61.96ms max=757.65ms count=7
+12-06 00:14:55.387  6420  6420 I GCoreUlr: Unbound from all signal providers.
+12-06 00:14:55.387  6420  6420 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-06 00:14:55.587  5118  5118 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-06 00:14:55.695  5118  5125 I ssisozx.telemet: Background concurrent copying GC freed 21280(1221KB) AllocSpace objects, 20(1540KB) LOS objects, 49% free, 5470KB/10MB, paused 20us,14us total 198.996ms
+12-06 00:14:55.755  1105  1120 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 46678(3760KB) AllocSpace objects, 2(240KB) LOS objects, 49% free, 5698KB/11MB, paused 49us,16us total 175.243ms
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.802  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.803  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.803  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.803  1105  1122 W System  : A resource failed to call release.
+12-06 00:14:55.837  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@3f54551 in: CREATED
+12-06 00:14:55.842  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@3f54551 in: STARTED
+12-06 00:14:55.848  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@3f54551 in: RESUMED
+12-06 00:14:56.010   523   540 W ziparchive: Unable to open '/data/app/~~koBTs4CbwV5Xd9dNJP40iA==/io.github.avsessisozx.telemet-GgW56uWej4vVvseyXDcNkA==/base.dm': No such file or directory
+12-06 00:14:56.012   523   540 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.MainActivity for user 0: +873ms
+12-06 00:14:56.048   837   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5f01c27
+12-06 00:14:56.098   523   537 W InputManager-JNI: Input channel object '32ec283 Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-06 00:14:56.116  1105  2392 D OneSearchSuggestProvider: Shut down the binder channel
+12-06 00:14:56.116  1105  1431 I IPCThreadState: oneway function results for code 2 on binder at 0x7ecf4ff923c0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-06 00:14:56.127  1809  3252 I PBSessionCacheImpl: Deleted sessionId[7957862654428136] from persistence.
+12-06 00:14:56.188   523   537 I ImeTracker: io.github.avsessisozx.telemet:fc1c5a8c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-06 00:14:56.188   523   537 I ImeTracker: io.github.avsessisozx.telemet:fc1c5a8c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:56.190  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-06 00:14:56.197  1809  2886 W SearchServiceCore: Abort, client detached.
+12-06 00:14:56.201  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:3da55d2b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:56.201  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 00:14:56.201  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-06 00:14:56.202  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 00:14:56.202   523  2205 I ImeTracker: com.google.android.apps.nexuslauncher:3da55d2b: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-06 00:14:56.208  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 00:14:56.229  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:56.232  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:56.235  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-06 00:14:56.419  5118  5118 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10192; state: ENABLED
+12-06 00:14:56.433  5118  5118 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-06 00:14:56.437  5118  5118 I Telemet : Telemet started (version 0.1.29)
+12-06 00:14:56.443  5118  5118 I Telemet : GPS started
+12-06 00:14:56.447  5118  5118 I Telemet : Sensors: gyroscope yes, gravity yes, barometer yes
+12-06 00:14:56.450  5118  5118 I Telemet : Backup recording started: surus_20261206_001456
+12-06 00:14:56.456  5118  5118 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:14:56.459  1033  1047 D BtGatt.GattService: registerScanner() - UUID=687d1bdf-a09c-467e-afc2-191b4376b88c
+12-06 00:14:56.460  1033  1047 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-06 00:14:56.460  1033  1224 D BtGatt.GattService: onScannerRegistered() - UUID=687d1bdf-a09c-467e-afc2-191b4376b88c, scannerId=4, status=0
+12-06 00:14:56.460  5118  5130 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=4 mScannerId=0
+12-06 00:14:56.461  1033  1047 D BtGatt.GattService: start scan with filters
+12-06 00:14:56.462  1033  1047 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=2218, mManufacturerData=[], mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+12-06 00:14:56.464  1033  1047 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:14:56.464  1033  1047 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-06 00:14:56.464  1033  1047 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-06 00:14:56.464  1033  1323 D BtGatt.ScanManager: handling starting scan
+12-06 00:14:56.464  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(268)] ScanFilterEnable in shim layer
+12-06 00:14:56.465  1033  1224 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=4, status=0, action=1
+12-06 00:14:56.466  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:14:56.467  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(243)] ScanFilterAdd in shim layer
+12-06 00:14:56.467  1033  1224 D BtGatt.GattService: onScanFilterConfig() - clientIf=4, action = 0 status = 0, filterType=0, availableSpace=0
+12-06 00:14:56.467  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:14:56.468  1033  1323 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+12-06 00:14:56.468  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+12-06 00:14:56.468  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:14:56.468  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:14:56.469  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:14:56.469  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=4
+12-06 00:14:56.469  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:14:56.469  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:14:56.469  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:14:56.470  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 2 ( in MS: 100 / 100, in scan unit: 160 / 160 ) [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:14:56.470  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:14:56.470  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:14:56.470  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:14:56.471  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:14:56.471  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:14:56.471  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:14:56.471  1033  1323 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 4
+12-06 00:14:56.477  5118  5118 I Telemet : Scan started (filtered)
+12-06 00:14:56.567  6420  6639 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:14:56.568  6420  6639 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-06 00:14:56.568  6420  6639 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-06 00:14:56.649  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:14:56.650  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:14:56.675   837   916 D EGL_emulation: app_time_stats: avg=4664.59ms min=4664.59ms max=4664.59ms count=1
+12-06 00:14:56.687  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:14:56.694  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:14:56.812   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:14:56.818   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:14:57.490  5118  5258 D EGL_emulation: app_time_stats: avg=244.36ms min=26.60ms max=722.20ms count=6
+12-06 00:14:57.609  6420  8241 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-06 00:14:57.624  6420  8241 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-06 00:14:57.625  6420  8241 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-06 00:14:57.625  6420  8241 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-06 00:14:57.630  6420  8241 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-06 00:14:57.632  6420  8241 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-06 00:14:57.632  6420  8241 I NamespaceManager: Package 1 name not found! Using module version.
+12-06 00:14:57.632  6420  8241 I NamespaceManager: Package rkpd name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package android.companion name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-06 00:14:57.633  6420  8241 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-06 00:14:57.634  6420  8241 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-06 00:14:57.634  6420  8241 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-06 00:14:57.687  6479  8272 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-06 00:14:57.851  6479  8272 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-06 00:14:57.860  6479  8272 I GmsDebugLogger: [73] 1801
+12-06 00:14:57.865  6479  8272 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-06 00:14:57.869  6479  8272 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-06 00:14:57.874  6479  8272 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-06 00:14:57.874  6479  8272 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-06 00:14:57.875  6479  8243 W Vision  : Request for optional module download of ocr failed. Request again.
+12-06 00:14:57.875  6479  8243 W Vision  : Would have logged:
+12-06 00:14:57.875  6479  8243 W Vision  : # dsae@37884fe7
+12-06 00:14:57.875  6479  8243 I Vision  : Schedule retrying download ocr at 302320 with backoff 40 seconds
+12-06 00:14:57.882  1662  1868 I TranscodeHelper: Empty transcode compat stale
+12-06 00:14:57.885  1662  1868 I TranscodeHelper: Parsed 0 packages from resource
+12-06 00:14:57.885  1662  1868 I TranscodeHelper: Parsed 8 packages from device config
+12-06 00:14:57.885  1662  1868 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-06 00:14:57.886  1662  1868 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-06 00:14:57.886  1662  1868 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-06 00:14:57.952  6420  8241 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-06 00:14:57.959  6420  8241 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-06 00:14:57.960  6420  8241 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-06 00:14:57.960  6420  8241 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-06 00:14:57.961  6420  8241 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-06 00:14:57.961  6420  8241 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-06 00:14:57.961  6420  8241 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-06 00:14:57.962  6420  8241 I NamespaceManager: Package 1 name not found! Using module version.
+12-06 00:14:57.962  6420  8241 I NamespaceManager: Package rkpd name not found! Using module version.
+12-06 00:14:57.962  6420  8241 I NamespaceManager: Package android.companion name not found! Using module version.
+12-06 00:14:57.962  6420  8241 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-06 00:14:57.963  6420  8241 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-06 00:14:57.963  6420  8241 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-06 00:14:57.963  6420  8241 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-06 00:14:57.964  6420  8241 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-06 00:14:57.964  6420  8241 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-06 00:14:57.964  6420  8241 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-06 00:14:57.964  6420  8241 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-06 00:14:57.965  6420  8241 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-06 00:14:57.965  6420  8241 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-06 00:14:57.965  6420  8241 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-06 00:14:57.965  6420  8241 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-06 00:14:58.286   132   132 I lowmemorykiller: lmkd data connection established
+12-06 00:14:58.318   132   132 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-06 00:14:58.318   132   132 I lowmemorykiller: Properties reinitilized
+12-06 00:14:58.318  8280  8280 I lowmemorykiller: lmkd updated properties successfully
+12-06 00:14:58.318   132   132 I lowmemorykiller: lmkd data connection dropped
+12-06 00:14:58.318   132   132 I lowmemorykiller: closing lmkd data connection
+12-06 00:14:58.332   523   523 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-06 00:14:58.333  3338  3338 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-06 00:14:58.333  3338  3706 I AiAiAutofill: Disconnected AiAiAugmentedAutofillService.
+12-06 00:14:58.336  3338  3706 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-06 00:14:58.498  1105  1105 I ActivityThread: Schedule relaunch activity: com.google.android.apps.nexuslauncher.NexusLauncherActivity
+12-06 00:14:58.500  1105  1105 D b/254119092: clearActivity
+12-06 00:14:58.500  1105  1105 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-06 00:14:58.505  1105  1105 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@4df9369
+12-06 00:14:58.512   523   537 W InputManager-JNI: Input channel object '73aea89 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:58.540  1105  1105 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-06 00:14:58.540  1105  1105 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-06 00:14:58.607  1105  1150 I AiAiSuggestUi: Connecting to system intelligence module.
+12-06 00:14:58.610  1105  1134 I AiAiSuggestUi: Successfully connected to system intelligence:
+12-06 00:14:58.632   837   837 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-06 00:14:58.635  3338  3591 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-06 00:14:58.637  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:14:58.638  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:14:58.638  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:14:58.638  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:14:58.639  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:14:58.639  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:14:58.639  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:14:58.640  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:14:58.640  1105  1105 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-06 00:14:58.641  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 00:14:58.642   837   837 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 00:14:58.642  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 00:14:58.644  1105  1105 D DeviceSearchAlg: search timeout = %d200
+12-06 00:14:58.646  1105  1105 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 00:14:58.646  1105  1105 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-06 00:14:58.649  1105  1105 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-06 00:14:58.659  6420  8241 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-06 00:14:58.669  3338  3338 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[mParcelledData.dataSize=684]] sessionId=[com.google.android.apps.nexuslauncher:fe138334-4fe9-434f-baa1-ccbf56be49f0,0]
+12-06 00:14:58.670  1105  1150 D SearchTargetUtil:  query= size=1
+12-06 00:14:58.670  1105  1150 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{icon_container_enabled=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,key_ipc_start=303115,hide_subtitle=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-06 00:14:58.676  1105  1105 I ContentCaptureHelper: Setting logging level to DEBUG
+12-06 00:14:58.676  1105  1105 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-06 00:14:58.676  1105  1105 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-06 00:14:58.682  1105  1105 D MainContentCaptureSession: Destroying session (ctx=com.google.android.apps.nexuslauncher.NexusLauncherActivity@50abe01, id=1737750845) with 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false]
+12-06 00:14:58.695  1105  1105 D AutofillManager: view is not autofillable - activity denied for autofill
+12-06 00:14:58.721  1105  1105 D TISBindHelper: TIS service connected
+12-06 00:14:58.721  1105  1105 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@5ea69b2
+12-06 00:14:58.721  1105  1105 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-06 00:14:58.727  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:6e27a746: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:58.727  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:6e27a746: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-06 00:14:58.732  1809  1809 I ImeTracker: com.google.android.googlequicksearchbox:search:b0461029: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:58.732  1809  1809 I ImeTracker: com.google.android.googlequicksearchbox:search:b0461029: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-06 00:14:58.739  1809  1809 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3999ab3
+12-06 00:14:58.747   523  2205 W InputManager-JNI: Input channel object '5b1d85a com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-06 00:14:58.783  5118  5258 D EGL_emulation: app_time_stats: avg=124.47ms min=27.68ms max=939.04ms count=10
+12-06 00:14:58.947   523   523 D BluetoothDeviceConfigChangeTracker: shouldRestartWhenPropertiesUpdated: INIT_gd_hal_snoop_logger_filtering='true',scan_timeout_millis='300000',location_denylist_name='',audio_policy_hf_enabled='true',INIT_gd_hal_snoop_logger_socket='true',location_denylist_advertising_data='⊈0016AAFE40/00FFFFFFF0,⊆0016AAFE/00FFFFFF,⊆00FF4C0002/00FFFFFFFF',le_audio_enabled_by_default='false',location_denylist_mac='',audio_policy_ag_enabled='true'
+12-06 00:14:58.947   523   523 D BluetoothDeviceConfigListener: All properties unchanged, skipping restart
+12-06 00:14:58.967   523   523 E DeviceConfig: Parsing int failed for location_mode
+12-06 00:14:59.027  6420  6426 I .gms.persistent: Background concurrent copying GC freed 256029(9703KB) AllocSpace objects, 9(432KB) LOS objects, 49% free, 14MB/29MB, paused 144us,18us total 105.694ms
+12-06 00:15:00.039   837   916 D EGL_emulation: app_time_stats: avg=836.25ms min=3.42ms max=3170.65ms count=4
+12-06 00:15:00.040  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:15:00.040  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:15:00.040  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:15:00.040  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:15:00.041  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 00:15:00.046   837   837 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 00:15:00.766  5118  5258 D EGL_emulation: app_time_stats: avg=965.47ms min=19.88ms max=1911.06ms count=2
+12-06 00:15:01.979  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:15:02.781  5118  5258 D EGL_emulation: app_time_stats: avg=990.05ms min=23.12ms max=1956.98ms count=2
+12-06 00:15:03.813   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:15:04.800  5118  5258 D EGL_emulation: app_time_stats: avg=1006.63ms min=21.43ms max=1991.83ms count=2
+12-06 00:15:06.675  1809  2886 I WorkerManager: dispose()
+12-06 00:15:06.675  1809  2886 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-06 00:15:06.815  5118  5258 D EGL_emulation: app_time_stats: avg=1000.63ms min=18.43ms max=1982.82ms count=2
+12-06 00:15:07.133   837   837 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-06 00:15:07.346   523   523 I ResourceTimer: GetResourceValue count=11279 pvalues=1000,8000,11000,26000
+12-06 00:15:07.347   523   523 I ResourceTimer: RetrieveAttributes count=17040 pvalues=1000,2000,4000,14000
+12-06 00:15:07.555   337  8290 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10156 0}
+12-06 00:15:07.556   337  8291 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:15:07.556   337  8291 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acd0d617090
+12-06 00:15:07.556   337  8291 I resolv  : doQuery: rcode=0, ancount=8, return value=265
+12-06 00:15:07.557   337  8292 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:15:07.558   337  8292 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acdfd615fb0
+12-06 00:15:07.558   337  8292 I resolv  : doQuery: rcode=0, ancount=8, return value=169
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at yyi.r(PG:5)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at yyi.b(PG:2)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at abqp.d(PG:4)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at agsb.c(PG:63)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at agsb.j(PG:38)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at agsb.d(PG:3)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at smg.run(PG:2)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at snu.run(PG:5)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at abpb.e(PG:5)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at zhp.f(PG:1)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at zhp.e(PG:1)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at zgl.run(PG:19)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at aosb.run(PG:3)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at yxr.run(PG:11)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: Caused by: efc
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	at zgl.run(PG:13)
+12-06 00:15:07.609  1752  2452 W YouTubeMusic: 	... 5 more
+12-06 00:15:08.831  5118  5258 D EGL_emulation: app_time_stats: avg=1005.23ms min=22.92ms max=1987.54ms count=2
+12-06 00:15:10.136   837   837 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-06 00:15:10.168  6420  6420 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-06 00:15:10.499  6479  7483 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.droidguard.DroidGuardModuleInitIntentOperation for action android.intent.action.BOOT_COMPLETED (6756) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjm.run() for 55.309s
+12-06 00:15:10.505   337  8293 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-06 00:15:10.507   337  8295 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:15:10.507   337  8296 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:15:10.507   337  8296 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acdfd618210
+12-06 00:15:10.507   337  8296 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-06 00:15:10.508   337  8295 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acd0d616990
+12-06 00:15:10.508   337  8295 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-06 00:15:10.509  6479  7483 D TrafficStats: tagSocket(82) with statsTag=0x30001803, statsUid=-1
+12-06 00:15:10.509   337   365 E BpfHandler: Unsupported protocol: 1
+12-06 00:15:10.510  6479  7483 I TrafficStats: tagSocketFd(82, 805312515, -1) failed with errno-93
+12-06 00:15:10.522  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 314 [CONTEXT service_id=218 ]
+12-06 00:15:10.541  6420  8169 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 314 [CONTEXT service_id=218 ]
+12-06 00:15:10.558   337  8298 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-06 00:15:10.559   337  8299 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:15:10.559   337  8299 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acd0d616990
+12-06 00:15:10.559   337  8299 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-06 00:15:10.560   337  8300 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:15:10.560   337  8300 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acdfd618210
+12-06 00:15:10.560   337  8300 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-06 00:15:10.561  3175  3535 D TrafficStats: tagSocket(102) with statsTag=0x1803, statsUid=10131
+12-06 00:15:10.641   523   536 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-06 00:15:10.659   523   523 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-06 00:15:10.663   523   536 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-06 00:15:10.665   523   536 I RemoteProvisionSysSvc: Fetching key 10131 for client 215700109
+12-06 00:15:10.665   523   536 I RegistrationProxy: getKeyAsync operation started with callback 43469890
+12-06 00:15:10.665  3815  3919 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 144567750
+12-06 00:15:10.666  3815  3919 I RkpdRegistrationBinder: Key successfully assigned to client
+12-06 00:15:10.666   523   523 I RemoteProvisionSysSvc: Successfully fetched key for client 215700109
+12-06 00:15:10.744  3175  8297 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-06 00:15:10.744  3175  8297 W libc    : Access denied finding property "service.adb.tls.port"
+12-06 00:15:10.746   337  8304 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-06 00:15:10.746  3175  8297 D TrafficStats: tagSocket(116) with statsTag=0x1809, statsUid=-1
+12-06 00:15:10.742  3175  3175 W IntentService[D: type=1400 audit(0.0:209): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-06 00:15:10.750  3175  8297 D TrafficStats: tagSocket(116) with statsTag=0x1809, statsUid=-1
+12-06 00:15:10.752  3175  8297 D TrafficStats: tagSocket(116) with statsTag=0x1809, statsUid=-1
+12-06 00:15:10.742  3175  3175 W IntentService[D: type=1400 audit(0.0:210): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-06 00:15:10.850  5118  5258 D EGL_emulation: app_time_stats: avg=1000.29ms min=20.53ms max=1980.04ms count=2
+12-06 00:15:11.090  3175  8297 W SystemServiceRegistry: No service published for: persistent_data_block
+12-06 00:15:11.523  6479  6567 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
+12-06 00:15:12.880  5118  5258 D EGL_emulation: app_time_stats: avg=1014.72ms min=47.20ms max=1982.23ms count=2
+12-06 00:15:13.812   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:15:14.091  6479  6756 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-06 00:15:14.897  5118  5258 D EGL_emulation: app_time_stats: avg=1008.66ms min=26.19ms max=1991.14ms count=2
+12-06 00:15:16.482  5118  5118 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:16.483  1033  1047 D BtGatt.GattService: stopScan() - queue size =4
+12-06 00:15:16.484  1033  1047 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-06 00:15:16.484  1033  1323 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:16.484  1033  1047 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-06 00:15:16.485  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:15:16.485  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:15:16.485  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:16.486  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+12-06 00:15:16.486  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:15:16.486  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:15:16.486  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:15:16.486  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 2 new scanMode 1 ( in MS: 730 / 183, in scan unit: 1168 / 292 ) [ScanClient scanModeApp 1 scanModeUsed 1 [appScanStats com.google.uid.shared:10131]]
+12-06 00:15:16.486  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:15:16.486  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:15:16.486  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:15:16.486  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:15:16.486  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:15:16.486  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:15:16.489  1033  1047 D BtGatt.GattService: unregisterScanner() - scannerId=4
+12-06 00:15:16.489  1033  1047 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:4
+12-06 00:15:16.490  5118  5118 I Telemet : Camera not found, scanning again in 3 s
+12-06 00:15:16.715  5118  5258 D EGL_emulation: app_time_stats: avg=900.54ms min=16.52ms max=1784.56ms count=2
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at yyi.r(PG:5)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at yyi.b(PG:2)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at abqp.d(PG:4)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at agsb.c(PG:63)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at agsb.j(PG:38)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at agsb.d(PG:3)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at smg.run(PG:2)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at snu.run(PG:5)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at abpb.e(PG:5)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at zhp.f(PG:1)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at zhp.e(PG:1)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at zgl.run(PG:19)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at aosb.run(PG:3)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at yxr.run(PG:11)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: Caused by: efc
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	at zgl.run(PG:13)
+12-06 00:15:17.177  1752  2452 W YouTubeMusic: 	... 5 more
+12-06 00:15:17.289  1809  2592 I BistoDBWrapper: Close DB
+12-06 00:15:18.914  5118  5258 D EGL_emulation: app_time_stats: avg=1099.54ms min=21.97ms max=2177.10ms count=2
+12-06 00:15:19.493  5118  5118 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:19.495  1033  2504 D BtGatt.GattService: registerScanner() - UUID=218137e7-9de3-4ee0-9e1c-070bf31c4b43
+12-06 00:15:19.495  1033  2504 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-06 00:15:19.496  1033  1224 D BtGatt.GattService: onScannerRegistered() - UUID=218137e7-9de3-4ee0-9e1c-070bf31c4b43, scannerId=4, status=0
+12-06 00:15:19.496  5118  5130 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=4 mScannerId=0
+12-06 00:15:19.497  1033  2504 D BtGatt.GattService: start scan with filters
+12-06 00:15:19.497  1033  2504 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded(null)
+12-06 00:15:19.499  1033  2504 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:19.499  1033  1323 D BtGatt.ScanManager: handling starting scan
+12-06 00:15:19.500  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(268)] ScanFilterEnable in shim layer
+12-06 00:15:19.500  1033  1224 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=4, status=0, action=1
+12-06 00:15:19.500  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:19.500  1033  1323 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+12-06 00:15:19.500  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:15:19.500  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:15:19.500  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:19.500  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=4
+12-06 00:15:19.500  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:15:19.500  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:15:19.500  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:15:19.501  1033  2504 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-06 00:15:19.501  1033  2504 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-06 00:15:19.501  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 2 ( in MS: 100 / 100, in scan unit: 160 / 160 ) [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:19.501  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:15:19.502  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:15:19.502  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:15:19.502  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:15:19.502  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:15:19.502  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:15:19.502  1033  1323 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 4
+12-06 00:15:19.502  5118  5118 I Telemet : Scan started (unfiltered)
+12-06 00:15:20.932  5118  5258 D EGL_emulation: app_time_stats: avg=498.00ms min=16.42ms max=1171.74ms count=4
+12-06 00:15:20.944  6420  8294 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-06 00:15:22.931  5118  5258 D EGL_emulation: app_time_stats: avg=996.73ms min=28.44ms max=1965.03ms count=2
+12-06 00:15:23.813   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:15:24.949  5118  5258 D EGL_emulation: app_time_stats: avg=998.65ms min=16.00ms max=1981.30ms count=2
+12-06 00:15:26.826  5118  5118 W Telemet : GPS problem: no data from the phone's GPS for 30 s (0 satellites visible). A mock-location app may still be selected in Developer options, or the system is blocking location.
+12-06 00:15:26.951  5118  5258 D EGL_emulation: app_time_stats: avg=994.15ms min=20.56ms max=1967.75ms count=2
+12-06 00:15:26.966  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "No GPS data from the phone"
+12-06 00:15:27.003  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "No satellite data is arriving. Open Settings → Developer options → \"Select mock location app\", set it to None and restart the phone. If you are indoors, go outside."
+12-06 00:15:27.036  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:15:27.036  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:15:27.055   837   916 D EGL_emulation: app_time_stats: avg=27015.63ms min=27015.63ms max=27015.63ms count=1
+12-06 00:15:27.071   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:27.076   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:27.858  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:27.878   983  8319 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-06 00:15:27.880  6420  8320 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:27.882  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:27.910  6479  6570 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+12-06 00:15:27.911  6479  6570 I TelephonySpamChimeraSer: Cleaning SIP Header local table of old entries [CONTEXT service_id=150 ]
+12-06 00:15:27.913  6420  8321 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService started execution. cause:5 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:27.918  6479  6570 I SpamListSync: Call spam module disabled. Skipping cleaning cache sip header table. [CONTEXT service_id=150 ]
+12-06 00:15:27.918  6479  6570 I TelephonySpamChimeraSer: Syncing Call Spam List [CONTEXT service_id=150 ]
+12-06 00:15:27.918  6479  6570 I SpamListSync: SpamListSyncChimeraService.syncSpamList called with tag: telephonyspam.SpamListSyncOneOffTask, extras: Bundle[{SpamList Type=0, Action=1.0}] [CONTEXT service_id=150 ]
+12-06 00:15:27.926  6479  6570 I SpamListSync: Call spam module disabled. Skipping spam list syncing. [CONTEXT service_id=150 ]
+12-06 00:15:27.940  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService started execution. cause:5 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:27.948  6420  8321 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService finished executing. cause:5 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:27.950  6479  6899 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures:
+12-06 00:15:27.994  6479  6899 I GmsDebugLogger: [73] 1801
+12-06 00:15:27.998  6479  6899 W ZappDownloader: No successful module downloads for requested features [].
+12-06 00:15:27.998  6479  6899 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[MapsCoreDynamite.integ:264320701100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MlkitBarcodeUi.optional:231818100000]
+12-06 00:15:28.005  6479  6899 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1796516128005) [CONTEXT service_id=264 ]
+12-06 00:15:28.011  6479  6899 I ChimeraConfigService: Scheduling checkin every 43201 seconds, with flex of 21600 seconds [CONTEXT service_id=264 ]
+12-06 00:15:28.019  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService finished executing. cause:5 result: 2 elapsed_millis: 107 uptime_millis: 107 exec_start_elapsed_seconds: 332 [CONTEXT service_id=218 ]
+12-06 00:15:28.097   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:28.099   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:28.099   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:28.099   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:28.334  5118  5258 D EGL_emulation: app_time_stats: avg=683.02ms min=21.75ms max=1344.29ms count=2
+12-06 00:15:28.361   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:28.365   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:28.365   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:28.365   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:28.848  5118  5118 W Telemet : GPS problem: 6 satellites visible but no position yet. Go outdoors with a clear sky.
+12-06 00:15:29.058  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:15:29.059  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:15:29.077   837   916 D EGL_emulation: app_time_stats: avg=505.63ms min=26.31ms max=1146.37ms count=4
+12-06 00:15:29.085   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:29.088   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:29.107   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:29.108   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:29.108   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:29.108   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:29.352  5118  5258 D EGL_emulation: app_time_stats: avg=140.75ms min=18.05ms max=357.06ms count=7
+12-06 00:15:29.363   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:29.364   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:29.365   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:29.365   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:30.119   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:30.122   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:30.122   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:30.122   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:30.358   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:30.362   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:30.362   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:30.362   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:30.370  5118  5258 D EGL_emulation: app_time_stats: avg=250.70ms min=16.34ms max=721.01ms count=4
+12-06 00:15:31.128   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:31.131   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:31.131   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:31.131   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:31.360   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:31.362   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:31.362   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:31.362   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:31.385  5118  5258 D EGL_emulation: app_time_stats: avg=164.87ms min=16.38ms max=435.72ms count=6
+12-06 00:15:32.138   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:32.139   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:32.139   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:32.139   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-06 00:15:32.144  5118  5118 I Telemet : Filled 36 s before the first GPS fix with the first position
+12-06 00:15:32.144  6420  6557 W FusedLocation: forcing availability [CONTEXT service_id=6 ]
+12-06 00:15:32.359   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:32.363   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:32.363   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:32.363   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-06 00:15:32.393  5118  5258 D EGL_emulation: app_time_stats: avg=243.89ms min=17.60ms max=734.63ms count=4
+12-06 00:15:32.929  5118  5118 I Telemet : GPS problem cleared
+12-06 00:15:33.035  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:15:33.035  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:15:33.061   837   916 D EGL_emulation: app_time_stats: avg=1991.67ms min=43.24ms max=3940.10ms count=2
+12-06 00:15:33.067   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:33.068   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:33.155   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:33.159   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:33.159   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:33.159   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-06 00:15:33.171  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "GPS signal OK"
+12-06 00:15:33.359   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:33.364   983  8319 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:33.364   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:33.364   983  8319 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-06 00:15:33.409  5118  5258 D EGL_emulation: app_time_stats: avg=163.32ms min=17.70ms max=405.46ms count=6
+12-06 00:15:33.814   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:15:33.852  1809  1809 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-06 00:15:33.861  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.861  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.861  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.861  1809  2886 I A       : Merging legacy hotword config map with new proto.
+12-06 00:15:33.862  1809  2886 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-06 00:15:33.862  1809  2886 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-06 00:15:33.862  1809  2886 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-06 00:15:33.862  1809  2886 I A       : Skipping. Expected model: 2 Found: 1
+12-06 00:15:33.862  1809  2886 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-06 00:15:33.863  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.863  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.865  1809  2886 I A       : Using proto config with mendel
+12-06 00:15:33.865  1809  2886 I MicroDetectionState: Should stop hotword detection immediately - true
+12-06 00:15:33.867  1809  2753 I NetworkRecognitionRnr: Using pair HTTP connection
+12-06 00:15:33.871  1809  3294 I A       : [Upload] Connected
+12-06 00:15:33.874  1809  3294 I NetworkRecognitionRnr: Using pair HTTP connection
+12-06 00:15:33.875  1809  1809 E A       : onError
+12-06 00:15:33.875  1809  1809 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-06 00:15:33.875  1809  1809 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 00:15:33.875  1809  1809 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-06 00:15:33.875  1809  1809 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:33.875  1809  1809 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:33.875  1809  1809 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-06 00:15:33.875  1809  1809 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-06 00:15:33.875  1809  1809 E A       : 	... 15 more
+12-06 00:15:33.875  1809  1809 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-06 00:15:33.875  1809  1809 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-06 00:15:33.875  1809  1809 E A       : 	... 12 more
+12-06 00:15:33.875  1809  3255 I A       : [Upload] Connected
+12-06 00:15:33.890  1809  1809 W A       : Failed to sync device settings.
+12-06 00:15:33.890  1809  1809 I A       : Retrying to sync device settings.
+12-06 00:15:33.905  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:15:33.905  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:15:33.905  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:15:33.905  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:15:33.905  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:15:33.905  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:15:33.905  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:15:33.905  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:15:33.905  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:15:33.905  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:15:33.986  2750  4323 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.987  2750  2750 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.988  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.988  2750  2750 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
+12-06 00:15:33.989  2750  2750 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:68 task received [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.989  2750  2750 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:73 TaskExecutor already running [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.989  2750  2750 I DialerTasks: com.android.voicemail.impl.scheduling.Tasks.createTask:59 Task.createTask create task:com.android.voicemail.impl.ActivationTask [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.989  2750  2750 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #4 for com.android.voicemail.impl.ActivationTask@c1e8076 queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.995  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.addTask:299 com.android.voicemail.impl.ActivationTask@c1e8076 added [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.995  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.runNextTask:345 minimal wait time:4994 [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:33.996  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.sleep:355 sleep for 4994 millis [CONTEXT enable_persistent_logger=true ]
+12-06 00:15:34.047  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:34.065  3338  3591 I AiAiEcho: Settings changed for uri: content://settings/secure/location_mode
+12-06 00:15:34.066   983  8319 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-06 00:15:34.068  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:15:34.068  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:15:34.068  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:15:34.068  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:15:34.069  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:15:34.069  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:15:34.069  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:15:34.069   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@6ac6a10
+12-06 00:15:34.069   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@81a3909
+12-06 00:15:34.069   523   540 I GnssVisibilityControl: Updating non-framework location access proxy apps in the GNSS HAL to: []
+12-06 00:15:34.069  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:15:34.071  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 00:15:34.072  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 00:15:34.074   837   837 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 00:15:34.076  1033  1323 D BtGatt.ScanManager: suspend scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:34.076  1033  1323 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:34.076  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:15:34.077  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:15:34.077  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:34.077  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+12-06 00:15:34.077  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:15:34.078  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 2 new scanMode 1 ( in MS: 730 / 183, in scan unit: 1168 / 292 ) [ScanClient scanModeApp 1 scanModeUsed 1 [appScanStats com.google.uid.shared:10131]]
+12-06 00:15:34.079  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:15:34.079  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:15:34.080  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:15:34.080  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:15:34.080  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:15:34.080  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:15:34.081  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:15:34.081  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:15:34.089  6420  6562 I FusedLocation: fused provider disabled - clearing locations [CONTEXT service_id=6 ]
+12-06 00:15:34.091  6420  6460 I NearbySharing: Location is disabled [CONTEXT service_id=194 ]
+12-06 00:15:34.092  6420  6460 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-06 00:15:34.092  6420  6460 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+12-06 00:15:34.093  6420  6460 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+12-06 00:15:34.093  6420  6460 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-06 00:15:34.095  6420  6460 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-06 00:15:34.097  6420  6460 I NearbySharing: Failed to scan for fast initiation because we're already scanning with isHighPowerAllowed=false. [CONTEXT service_id=194 ]
+12-06 00:15:34.102  5118  5118 W Telemet : Location turned off! No GPS data will arrive.
+12-06 00:15:34.104   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@6ac6a10
+12-06 00:15:34.105   523   540 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@81a3909
+12-06 00:15:34.106   523   761 D WifiActiveModeWarden: Switching all client mode managers
+12-06 00:15:34.111  6420  6460 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-06 00:15:34.111  6420  6460 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+12-06 00:15:34.121   837   916 D EGL_emulation: app_time_stats: avg=530.03ms min=48.51ms max=1011.55ms count=2
+12-06 00:15:34.127  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:34.127  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:34.127  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:34.127  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:34.127  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:34.132  6420  6420 D BoundBrokerSvc: onUnbind: Intent { act=android.net.action.RECOMMEND_NETWORKS cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-06 00:15:34.151  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.MODE_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:34.151  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to DISABLED. Cancelling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:34.151  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.152  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.152  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.152  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.153  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.153  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.backup.OdlhBackupService.OdlhBackup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.153  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.154  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.154  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.154  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.155  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.160  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:34.163  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:34.170  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:34.170  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:34.170  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:34.171  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:34.171  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:34.171  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:34.171  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:34.171  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:34.172  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:34.172  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:34.176  6479  6479 I NearbySharing: SharingTileService created. [CONTEXT service_id=194 ]
+12-06 00:15:34.177  6479  6567 I NearbySharing: Create pesudo logger. [CONTEXT service_id=194 ]
+12-06 00:15:34.186  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
+12-06 00:15:34.188  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 114 uptime_millis: 114 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
+12-06 00:15:34.189   523  2221 D SafetySourceDataValidator: Package com.google.android.gms has expected signature
+12-06 00:15:34.189   523  2221 D SafetySourceDataValidator: Package com.google.android.gms has expected signature
+12-06 00:15:34.195  6420  6420 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-06 00:15:34.195  6420  6420 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-06 00:15:34.202  6479  8330 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:34.202  6479  8330 I LocationHistory: [IntentOperation] Device settings changed to DISABLED. Cancelling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:34.203  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.203  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.203  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.204  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.204  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.205  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.backup.OdlhBackupService.OdlhBackup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.205  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.205  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.206  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.206  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.207  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.208  6479  8330 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:34.209  6479  8330 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:34.217  6420  8327 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.222  6420  6457 W WearableService: onGetService: Wear is not available on this device.
+12-06 00:15:34.226  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:34.227  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to DISABLED. Cancelling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:34.229  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.229  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.237  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.238  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.239  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.241  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.backup.OdlhBackupService.OdlhBackup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.241  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.242  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.243  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.244  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.244  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.246  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:34.246  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:34.248  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:34.248  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to DISABLED. Cancelling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:34.248  6420  6581 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms [CONTEXT service_id=194 ]
+12-06 00:15:34.248  6420  8363 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.251  6420  8363 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.253  6420  8320 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.254  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.254  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.255  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.256  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.256  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.256  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:34.256  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.backup.OdlhBackupService.OdlhBackup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.257  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.257  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.257  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.258  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.258  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is cancelled [CONTEXT service_id=173 ]
+12-06 00:15:34.259  6420  8361 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:34.259  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:34.259  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:34.261  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:34.263  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:34.264  6420  6639 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.264  6420  6639 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-06 00:15:34.264  6420  6639 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-06 00:15:34.265  6420  8361 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:34.266  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:34.270  6420  8320 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.281  6420  8361 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:34.285  6420  8320 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:34.286  6420  8294 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-06 00:15:34.286  6420  8294 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-06 00:15:34.286  6420  8294 I SemanticLocation: 	... 19 more
+12-06 00:15:34.291  6420  8320 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:34.292  6420  8320 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:34.297  6420  6420 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:34.298  6420  6420 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-06 00:15:34.954  5118  5118 W Telemet : GPS problem: phone location is turned off
+12-06 00:15:35.081  5118  5258 D EGL_emulation: app_time_stats: avg=553.72ms min=27.30ms max=1457.85ms count=3
+12-06 00:15:35.147  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Location is turned off. Turn it on in the phone's settings."
+12-06 00:15:35.156  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:15:35.180  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:15:35.266  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:15:35.267  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-32.png
+12-06 00:15:35.270  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:35.291  6420  8360 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 339 [CONTEXT service_id=218 ]
+12-06 00:15:35.295  6420  8361 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 339 [CONTEXT service_id=218 ]
+12-06 00:15:35.387  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-32.txt
+12-06 00:15:35.389  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:35.396  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-32.txt'.
+12-06 00:15:35.408  6420  8360 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 339 [CONTEXT service_id=218 ]
+12-06 00:15:35.411  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 339 [CONTEXT service_id=218 ]
+12-06 00:15:35.716  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Location is turned off. Turn it on in the phone's settings."
+12-06 00:15:35.718  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:15:35.742  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:15:35.771  6420  6639 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:35.772  6420  6639 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-06 00:15:35.772  6420  6639 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-06 00:15:35.796  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:15:35.796  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:15:35.796  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:15:35.796  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:15:35.796  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:15:35.796  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:15:35.796  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:15:35.796  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:15:35.796  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:15:35.796  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:15:35.825  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:15:35.826  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-33.png
+12-06 00:15:35.828  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:35.851  6420  8361 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+12-06 00:15:35.853  6420  8360 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+12-06 00:15:35.918   523  2221 D ConnectivityService: requestNetwork for uid/pid:10132/1809 activeRequest: null callbackRequest: 159 [NetworkRequest [ REQUEST id=159, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-06 00:15:35.920   337   364 I netd    : networkSetPermissionForNetwork(101, 0) <1.65ms>
+12-06 00:15:35.926   523   768 D ConnectivityService: NetReassign [159 : null → 101] [c 0] [a 3] [i 4]
+12-06 00:15:35.926   523   768 D ConnectivityService: reportNetworkConnectivity(100, false) by 10132
+12-06 00:15:35.927  5118  5118 W Telemet : GPS signal lost
+12-06 00:15:35.929   994  2081 D NetworkMonitor/100: Forcing reevaluation for UID 10132. Dns signal count: 0
+12-06 00:15:35.930   994  8369 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.931   994  8368 D TrafficStats: tagSocket(108) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.932   994  8369 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.933   337  8370 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-06 00:15:35.934   337  8370 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acc4d61c970
+12-06 00:15:35.934   994  8368 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.939   337  8372 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-06 00:15:35.939   337  8373 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-06 00:15:35.942   337  8374 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-06 00:15:35.948   337  8373 I resolv  : res_nsend: used send_dg 256 terrno: 0
+12-06 00:15:35.949   337  8374 I resolv  : res_nsend: used send_dg 160 terrno: 0
+12-06 00:15:35.949   337  8372 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-06 00:15:35.950   994   994 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.951   994   994 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.952   994  8369 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 21ms OK 142.251.150.120,2001:4860:4826:7800::
+12-06 00:15:35.953   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.953   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.954   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.955   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.955   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.956   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.957   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.957   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.958   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.959   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.960   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.960   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.962   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.963   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.963   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.964   994   994 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-06 00:15:35.964   337  8375 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-06 00:15:35.965   994  8368 D NetworkMonitor/100: PROBE_DNS www.google.com 34ms OK 142.251.155.119,142.251.156.119,142.251.154.119,142.251.153.119,142.251.151.119,142.251.150.119,142.251.152.119,142.251.157.119,2001:4860:482b:7700::,2001:4860:4826:7700::,2001:4860:482a:7700::,2001:4860:482d:7700::,2001:4860:4829:7700::,2001:4860:4827:7700::,2001:4860:482c:7700::,2001:4860:4828:7700::
+12-06 00:15:35.966   337  8377 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:15:35.966   337  8377 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acc4d61ca50
+12-06 00:15:35.966   337  8377 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-06 00:15:35.967   337  8378 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-06 00:15:35.968   337  8379 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:15:35.968   337  8379 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acd0d6128d0
+12-06 00:15:35.969   337  8379 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-06 00:15:35.970   337  8376 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-06 00:15:35.971   337  8376 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acc4d61c970
+12-06 00:15:35.972   337  8376 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-06 00:15:35.973   994  8369 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.973   337  8380 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-06 00:15:35.973   337  8380 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7acc6d618530
+12-06 00:15:35.973   337  8380 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-06 00:15:35.975   994  8368 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-06 00:15:35.994  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-33.txt
+12-06 00:15:35.996  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:36.000  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-33.txt'.
+12-06 00:15:36.003   994  8369 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=44ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sun, 06 Dec 2026 00:15:36 GMT], X-Android-Received-Millis=[1796516136002], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796516135990]}
+12-06 00:15:36.013   994  8368 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=47ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sun, 06 Dec 2026 00:15:36 GMT], X-Android-Received-Millis=[1796516136012], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796516136005]}
+12-06 00:15:36.015   994  8367 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=85ms
+12-06 00:15:36.016   523   768 D ConnectivityService: [100 WIFI] validation passed
+12-06 00:15:36.026  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+12-06 00:15:36.029  6420  8320 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+12-06 00:15:36.170  5118  5258 D EGL_emulation: app_time_stats: avg=272.12ms min=33.46ms max=560.88ms count=4
+12-06 00:15:36.297  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Location is turned off. Turn it on in the phone's settings."
+12-06 00:15:37.143  3338  3590 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-06 00:15:37.143  3338  3590 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-06 00:15:37.155   837   916 D EGL_emulation: app_time_stats: avg=3033.39ms min=3033.39ms max=3033.39ms count=1
+12-06 00:15:37.163   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:37.179   837   913 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-06 00:15:37.187  5118  5258 D EGL_emulation: app_time_stats: avg=500.09ms min=24.47ms max=975.71ms count=2
+12-06 00:15:37.220  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:37.256  3338  3591 I AiAiEcho: Settings changed for uri: content://settings/secure/location_mode
+12-06 00:15:37.256  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:15:37.256  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:15:37.256  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:15:37.257   523   540 D GnssCallbackJni: gnssSetCapabilitiesCb: 65u
+12-06 00:15:37.257  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:15:37.258  3338  3445 I AiAiEcho: Predicting[0]:
+12-06 00:15:37.258  3338  3445 I AiAiEcho: EchoTargets:
+12-06 00:15:37.258  3338  3445 I AiAiEcho: Filtered by AiAi flag check:
+12-06 00:15:37.258  3338  3445 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-06 00:15:37.259  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-06 00:15:37.259  3338  3445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-06 00:15:37.260   523   540 D GnssCallbackJni: gnssSetSystemInfoCb: yearOfHw=2023, name=Android Studio Emulator GPS
+12-06 00:15:37.260   837   837 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-06 00:15:37.264   523   540 I GnssLocationProviderJni: Unable to initialize IGnssNi interface.
+12-06 00:15:37.264   523   540 D GnssLocationProviderJni: GnssPowerIndicationCallback::setCapabilitiesCb: 63u
+12-06 00:15:37.269   523   540 I GnssVisibilityControl: Updating non-framework location access proxy apps in the GNSS HAL to: []
+12-06 00:15:37.276  1033  1323 D BtGatt.ScanManager: resume scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:37.276  1033  1323 D BtGatt.ScanManager: handling starting scan
+12-06 00:15:37.276  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(268)] ScanFilterEnable in shim layer
+12-06 00:15:37.277  6420  6457 W WearableService: onGetService: Wear is not available on this device.
+12-06 00:15:37.278  1033  1224 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=4, status=0, action=1
+12-06 00:15:37.279  6420  8346 I NearbySharing: Location is enabled [CONTEXT service_id=194 ]
+12-06 00:15:37.280  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:37.282  1033  1323 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+12-06 00:15:37.284  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:15:37.285  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:15:37.285  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:37.286  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=4
+12-06 00:15:37.286  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:15:37.286  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:15:37.286  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:15:37.286  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 2 ( in MS: 100 / 100, in scan unit: 160 / 160 ) [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:37.286  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:15:37.287  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:15:37.288  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:15:37.288  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:15:37.288  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:15:37.288  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:15:37.289  1033  1323 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 4
+12-06 00:15:37.298  5118  5118 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:37.301  1033  1047 D BtGatt.GattService: stopScan() - queue size =4
+12-06 00:15:37.302  1033  1047 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-06 00:15:37.302  1033  1047 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-06 00:15:37.303  1033  1323 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats io.github.avsessisozx.telemet]]
+12-06 00:15:37.303  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-06 00:15:37.311  6420  8346 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-06 00:15:37.311  6420  8346 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+12-06 00:15:37.311  6420  8346 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+12-06 00:15:37.311  6420  8346 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-06 00:15:37.313  6420  8346 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-06 00:15:37.313   983  8399 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-06 00:15:37.318  6420  8346 I NearbySharing: Failed to scan for fast initiation because we're already scanning with isHighPowerAllowed=false. [CONTEXT service_id=194 ]
+12-06 00:15:37.318  6420  8346 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-06 00:15:37.318  6420  8346 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+12-06 00:15:37.320  1033  1224 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=4, status=0, action=0, availableSpace=0
+12-06 00:15:37.320  1033  1224 D BtGatt.ScanManager: callback done for scannerId - 4 status - 0
+12-06 00:15:37.321   523   761 D WifiActiveModeWarden: Switching all client mode managers
+12-06 00:15:37.324  1033  1047 D BtGatt.GattService: unregisterScanner() - scannerId=4
+12-06 00:15:37.324  1033  1047 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:4
+12-06 00:15:37.325  1033  1323 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+12-06 00:15:37.325  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-06 00:15:37.325  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-06 00:15:37.325  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-06 00:15:37.325  1033  1323 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 2 new scanMode 1 ( in MS: 730 / 183, in scan unit: 1168 / 292 ) [ScanClient scanModeApp 1 scanModeUsed 1 [appScanStats com.google.uid.shared:10131]]
+12-06 00:15:37.325  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-06 00:15:37.325  1033  1323 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-06 00:15:37.327  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-06 00:15:37.327  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-06 00:15:37.327  1033  1193 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-06 00:15:37.328  1033  1224 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-06 00:15:37.333  5118  5118 I Telemet : GPS stopped
+12-06 00:15:37.341  1809  2378 W LocationOracle: No location returned by GMS core getLastLocation()
+12-06 00:15:37.348  6479  8330 I LocationHistory: [IntentOperation] Handling action android.location.MODE_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:37.348  6479  8330 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:37.348  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.348  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:37.349  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.349  6479  8330 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.350  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.351  6479  8330 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.354   523   537 D SafetySourceDataValidator: Package com.google.android.gms has expected signature
+12-06 00:15:37.354   523   537 D SafetySourceDataValidator: Package com.google.android.gms has expected signature
+12-06 00:15:37.360   983  8399 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-06 00:15:37.361   983  8399 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-06 00:15:37.361   983  8399 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-06 00:15:37.361   983  8399 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-06 00:15:37.371  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:37.371  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:37.371  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:37.378  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:37.378  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairHandler: Received action android.location.PROVIDERS_CHANGED [CONTEXT service_id=265 ]
+12-06 00:15:37.379  6420  6639 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+12-06 00:15:37.383  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:37.391  1662  1677 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/surus_20261206_001456.fit. Uid: 10192
+12-06 00:15:37.395  6420  6639 D BluetoothAdapter: isLeEnabled(): ON
+12-06 00:15:37.395  6420  6639 I NearbyDiscovery: FastPairScanner: eventType=LOCATION, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+12-06 00:15:37.395  6420  6639 I NearbyDiscovery: FastPairScanner: nothing changed, eventType=LOCATION [CONTEXT service_id=265 ]
+12-06 00:15:37.400  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:15:37.406  1662  1677 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/surus_20261206_001456.gpx. Uid: 10192
+12-06 00:15:37.410  5118  5118 I Telemet : Ride saved: Downloads/Telemet/surus_20261206_001456.fit and .gpx (42 points, 0.0 km)
+12-06 00:15:37.413  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
+12-06 00:15:37.417  6420  8294 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 55 uptime_millis: 55 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
+12-06 00:15:37.418  5118  5118 I Telemet : Telemet stopped
+12-06 00:15:37.424  6420  6552 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-06 00:15:37.426  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:37.426  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:37.426  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.426  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.426  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.427  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.428  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.428  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.428  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.428  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.428  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.432  6420  8327 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.438  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:37.438  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.439  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:37.439  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.440  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.448  6420  6552 W SystemServiceRegistry: No service published for: wifirtt
+12-06 00:15:37.450  6420  8360 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.453   523  2279 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=341881 mSleepTimeMs=0 mIdleTimeMs=341878 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-06 00:15:37.455  6420  6639 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.458  6420  8356 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.462  6479  8357 I LocationHistory: [IntentOperation] Handling action android.location.PROVIDERS_CHANGED [CONTEXT service_id=314 ]
+12-06 00:15:37.463  6479  8357 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-06 00:15:37.463  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.464  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.464  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.465  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.465  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.466  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService is not available. This may cause the task to be lost.
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 W GmsTaskScheduler: com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService is not available. This may cause the task to be lost.
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedLocation is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditMergeJob.EditMergeJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.HistoricalBusynessProcessingService.HistoricalBusyness is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.467  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.468  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-06 00:15:37.468  6479  8357 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-06 00:15:37.473  6420  6639 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-06 00:15:37.474  6420  6639 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-06 00:15:37.475  6420  6552 W SystemServiceRegistry: No service published for: wifirtt
+12-06 00:15:37.477  1809  3253 W A       : [Download] response code: 400
+12-06 00:15:37.540  6420  8360 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.543  6420  8355 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.551   337   364 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-06 00:15:37.555  6420  8360 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-06 00:15:37.628  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:37.629  6420  8361 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:37.643  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:37.653  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:37.655  6420  8361 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:37.658  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:37.664  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction android.location.PROVIDERS_CHANGED
+12-06 00:15:37.665  6479  6479 D BoundBrokerSvc: onBind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:15:37.665  6479  6479 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:15:37.667  6420  8361 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:37.671  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:37.676  6420  8359 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-06 00:15:37.676  6420  8359 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-06 00:15:37.676  6420  8359 I SemanticLocation: 	... 22 more
+12-06 00:15:37.676  6420  8361 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.android.location.internal.server.ACTION_RESTARTED
+12-06 00:15:37.677  6420  8361 I GCoreUlr: WorldUpdater:com.google.android.location.internal.server.ACTION_RESTARTED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-06 00:15:37.678  6420  8361 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:37.684  6420  6420 I GCoreUlr: Unbound from all signal providers.
+12-06 00:15:37.684  6420  6420 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-06 00:15:37.686  6420  8359 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-06 00:15:37.686  6420  8359 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at cadb.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-06 00:15:37.686  6420  8359 I SemanticLocation: 	... 14 more
+12-06 00:15:37.692  6479  8329 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+12-06 00:15:37.702  6479  8329 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2318189190800,tflite_dynamite:2640104055100800+tflite_dynamite
+12-06 00:15:37.707  6479  8329 I GmsDebugLogger: [73] 1801
+12-06 00:15:37.710  6479  8329 W ZappDownloader: No successful module downloads for requested features [tflite_dynamite].
+12-06 00:15:37.710  6479  8329 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-06 00:15:37.714  6479  8329 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-06 00:15:37.714  6479  8329 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-06 00:15:37.797  5118  5136 I TestRunner: finished: t13_gpsIssueWarning(io.github.avsessisozx.telemet.UiFlowTest)

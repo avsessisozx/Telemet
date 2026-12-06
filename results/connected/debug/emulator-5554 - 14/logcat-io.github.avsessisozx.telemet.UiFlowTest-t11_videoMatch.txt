@@ -1,0 +1,1019 @@
+12-06 00:14:24.078  5118  5136 I TestRunner: started: t11_videoMatch(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:24.135   523  2284 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-06 00:14:24.138   837   837 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-06 00:14:24.141   523   540 I ActivityManager: Broadcast completed: result=0
+12-06 00:14:24.151   837   910 D SplashScreenView: Build android.window.SplashScreenView{860b07 V.E...... ......ID 0,0-0,0}
+12-06 00:14:24.151   837   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-06 00:14:24.151   837   910 D SplashScreenView: Branding: view: android.view.View{ed90434 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-06 00:14:24.163   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:24.202  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.VideoSyncActivity@5f1c8c1 in: PRE_ON_CREATE
+12-06 00:14:24.394  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.VideoSyncActivity@5f1c8c1 in: CREATED
+12-06 00:14:24.395  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.VideoSyncActivity@5f1c8c1 in: STARTED
+12-06 00:14:24.396  5118  5118 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.VideoSyncActivity@5f1c8c1 in: RESUMED
+12-06 00:14:24.501  6420  7714 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-06 00:14:24.596  6420  6460 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-06 00:14:24.649  6420  7715 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-06 00:14:24.663  6420  6460 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-06 00:14:24.821   523   540 W ziparchive: Unable to open '/data/app/~~koBTs4CbwV5Xd9dNJP40iA==/io.github.avsessisozx.telemet-GgW56uWej4vVvseyXDcNkA==/base.dm': No such file or directory
+12-06 00:14:24.824   523   540 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.VideoSyncActivity for user 0: +646ms
+12-06 00:14:24.861   523  1217 I ImeTracker: io.github.avsessisozx.telemet:c1b852e5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-06 00:14:24.861   523  1217 I ImeTracker: io.github.avsessisozx.telemet:c1b852e5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-06 00:14:24.882  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-06 00:14:24.896  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:24.898  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-06 00:14:24.899  1033  1323 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-06 00:14:24.899  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-06 00:14:24.900  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-06 00:14:24.903  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-06 00:14:24.908  1578  1578 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-06 00:14:24.925  1809  3252 I PBSessionCacheImpl: Deleted sessionId[7957862654428134] from persistence.
+12-06 00:14:24.940  1105  2392 D OneSearchSuggestProvider: Shut down the binder channel
+12-06 00:14:24.964  1809  2886 W SearchServiceCore: Abort, client detached.
+12-06 00:14:24.973  1105  2235 I IPCThreadState: oneway function results for code 2 on binder at 0x7ecf4ff90380 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-06 00:14:24.976  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:b675b487: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-06 00:14:24.976  1105  1150 I ImeTracker: com.google.android.apps.nexuslauncher:b675b487: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-06 00:14:25.003   837   908 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c51df1e
+12-06 00:14:25.008   523  1217 W InputManager-JNI: Input channel object '6758930 Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-06 00:14:25.011  6479  7473 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-06 00:14:25.033  6479  7473 I Icing   : Indexing done com.google.android.gms-apps
+12-06 00:14:25.047  5118  5118 I Telemet : Video match: 3 video(s) read
+12-06 00:14:25.053  5118  5118 I Telemet : Video match: time source FILE_UTC, offset 0 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:25.355  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "vs_clip_2"
+12-06 00:14:25.360  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view is an instance of android.view.ViewGroup and has descendant matching an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "100")}' assertion on view view.getTag() is "vs_clip_0"
+12-06 00:14:25.365  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view is an instance of android.view.ViewGroup and has descendant matching an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "no matching ride")}' assertion on view view.getTag() is "vs_clip_2"
+12-06 00:14:25.595  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-06 00:14:25.596  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-06 00:14:26.083  5118  5258 D EGL_emulation: app_time_stats: avg=183.95ms min=15.94ms max=870.29ms count=7
+12-06 00:14:26.105  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:26.106  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:26.106  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:26.106  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:26.106  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:26.106  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:26.106  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:26.106  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:26.106  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:26.106  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:26.465  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:14:26.499  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:26.517  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "vs_offset_1"
+12-06 00:14:26.521  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:26.524  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "vs_offset_1"
+12-06 00:14:26.528  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=655.5, y[0]=1488.5, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=270972, downTime=270972, deviceId=-1, source=0x1002, displayId=0, eventId=-447898111 }
+12-06 00:14:26.529  5118  5118 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-06 00:14:26.536  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 270 [CONTEXT service_id=218 ]
+12-06 00:14:26.538  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 270 [CONTEXT service_id=218 ]
+12-06 00:14:26.567  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=655.5, y[0]=1488.5, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=271012, downTime=270972, deviceId=-1, source=0x1002, displayId=0, eventId=-200646733 }
+12-06 00:14:26.583  5118  5118 I Telemet : Video match: time source FILE_UTC, offset 1 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:26.587   399   399 D audioserver: FGS Logger Transaction failed
+12-06 00:14:26.587   399   399 D audioserver: -129
+12-06 00:14:26.589   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(11)
+12-06 00:14:26.751   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:26.751   399   497 D audioserver: -129
+12-06 00:14:26.835  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Time offset: +1 s"}' assertion on view view.getTag() is "vs_offset_text"
+12-06 00:14:26.841  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "vs_offset_-1"
+12-06 00:14:26.846  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:26.848  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "vs_offset_-1"
+12-06 00:14:26.852  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=422.5, y[0]=1488.5, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=271296, downTime=271296, deviceId=-1, source=0x1002, displayId=0, eventId=-216547896 }
+12-06 00:14:26.892  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=422.5, y[0]=1488.5, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=271336, downTime=271296, deviceId=-1, source=0x1002, displayId=0, eventId=-747386923 }
+12-06 00:14:26.899   399   399 D audioserver: FGS Logger Transaction failed
+12-06 00:14:26.900   399   399 D audioserver: -129
+12-06 00:14:26.900  5118  5118 I Telemet : Video match: time source FILE_UTC, offset 0 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:26.933   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(33)
+12-06 00:14:26.964   837  1309 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 0
+12-06 00:14:27.002   523   893 D BufferPoolAccessor2.0: evictor expired: 6, evicted: 0
+12-06 00:14:27.133   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:27.133   399   497 D audioserver: -129
+12-06 00:14:27.217  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Time offset: 0 s"}' assertion on view view.getTag() is "vs_offset_text"
+12-06 00:14:28.071  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:28.085  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "vs_save_each"
+12-06 00:14:28.094  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:28.101  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "vs_save_each"
+12-06 00:14:28.109  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
+12-06 00:14:28.112  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.5, y[0]=1783.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272556, downTime=272556, deviceId=-1, source=0x1002, displayId=0, eventId=-330204187 }
+12-06 00:14:28.115  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
+12-06 00:14:28.151  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.5, y[0]=1783.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272596, downTime=272556, deviceId=-1, source=0x1002, displayId=0, eventId=-690236204 }
+12-06 00:14:28.173   399  5290 D audioserver: FGS Logger Transaction failed
+12-06 00:14:28.174   399  5290 D audioserver: -129
+12-06 00:14:28.180  5118  5258 D EGL_emulation: app_time_stats: avg=121.23ms min=20.64ms max=1174.65ms count=17
+12-06 00:14:28.191  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:28.247   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(5)
+12-06 00:14:28.281  1662  1677 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0001_D.fit. Uid: 10192
+12-06 00:14:28.328  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:28.342  1662  1677 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0001_D.gpx. Uid: 10192
+12-06 00:14:28.357  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
+12-06 00:14:28.374  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:28.376  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
+12-06 00:14:28.382  1662  1677 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0002_D.fit. Uid: 10192
+12-06 00:14:28.395  1662  1677 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:28.400  1662  1678 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0002_D.gpx. Uid: 10192
+12-06 00:14:28.404  5118  5118 I Telemet : Video match: saved 4 file(s)
+12-06 00:14:28.406   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:28.406   399   497 D audioserver: -129
+12-06 00:14:28.489  2750  4323 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.490  2750  2750 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.491  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.495  2750  2750 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
+12-06 00:14:28.496  2750  2750 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:68 task received [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.496  2750  2750 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:73 TaskExecutor already running [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.497  2750  2750 I DialerTasks: com.android.voicemail.impl.scheduling.Tasks.createTask:59 Task.createTask create task:com.android.voicemail.impl.ActivationTask [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.497  2750  2750 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #3 for com.android.voicemail.impl.ActivationTask@a91218d queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.504  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.addTask:299 com.android.voicemail.impl.ActivationTask@a91218d added [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.504  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.runNextTask:345 minimal wait time:4994 [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.504  2750  2750 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.sleep:355 sleep for 4994 millis [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:28.542  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "vs_share"
+12-06 00:14:29.272  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:29.272  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:29.272  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:29.272  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:29.272  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:29.272  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:29.272  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:29.272  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:29.272  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:29.272  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:29.407  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:29.419  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "vs_save_merged"
+12-06 00:14:29.427  5118  5118 I ScrollToAction: View is already displayed. Returning.
+12-06 00:14:29.430  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "vs_save_merged"
+12-06 00:14:29.436  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2117.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=273880, downTime=273880, deviceId=-1, source=0x1002, displayId=0, eventId=-65839747 }
+12-06 00:14:29.439  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 273 [CONTEXT service_id=218 ]
+12-06 00:14:29.442  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 273 [CONTEXT service_id=218 ]
+12-06 00:14:29.477  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2117.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=273921, downTime=273880, deviceId=-1, source=0x1002, displayId=0, eventId=-320657238 }
+12-06 00:14:29.489   399  5290 D audioserver: FGS Logger Transaction failed
+12-06 00:14:29.489   399  5290 D audioserver: -129
+12-06 00:14:29.492  5118  5258 D EGL_emulation: app_time_stats: avg=184.71ms min=18.70ms max=1031.62ms count=7
+12-06 00:14:29.585   399   497 D AudioFlinger: mixer(0x758af5f1f930) throttle end: throttle time(22)
+12-06 00:14:29.633  1662  1678 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:29.638  1662  1678 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0001_D_+1.fit. Uid: 10192
+12-06 00:14:29.655  1662  1678 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:29.674  1662  1678 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Telemet/DJI_A_0001_D_+1.gpx. Uid: 10192
+12-06 00:14:29.685  5118  5118 I Telemet : Video match: saved 2 file(s)
+12-06 00:14:29.742  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
+12-06 00:14:29.743   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:29.743   399   497 D audioserver: -129
+12-06 00:14:29.749  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
+12-06 00:14:29.845  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "vs_share"
+12-06 00:14:29.851  5118  5118 I ViewInteraction: Performing 'scroll to' action on view view.getTag() is "vs_overlay"
+12-06 00:14:29.858  5118  5118 I ViewInteraction: Performing 'single click' action on view view.getTag() is "vs_overlay"
+12-06 00:14:29.861  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2266.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=274306, downTime=274306, deviceId=-1, source=0x1002, displayId=0, eventId=-995056194 }
+12-06 00:14:29.907  1105  1105 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.5, y[0]=2266.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=BUTTON_PRIMARY, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=274348, downTime=274306, deviceId=-1, source=0x1002, displayId=0, eventId=-93744866 }
+12-06 00:14:29.919   399  5290 D audioserver: FGS Logger Transaction failed
+12-06 00:14:29.919   399  5290 D audioserver: -129
+12-06 00:14:29.927  5118  7713 I Telemet : Overlay video: DJI_A_0001_D_overlay.mp4 1920x1080, 6 s
+12-06 00:14:29.942  1662  1678 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:29.943  1662  1678 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:29.959   480   835 D BufferPoolAccessor2.0: bufferpool2 0x7b31a099f598 : 0(0 size) total buffers - 0(0 size) used buffers - 119/121 (recycle/alloc) - 2/120 (fetch/transfer)
+12-06 00:14:29.959   480   835 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-06 00:14:29.967  1662  1678 I MediaProvider: Open with lower FS for /storage/emulated/0/Movies/Telemet/.pending-1797120869-DJI_A_0001_D_overlay.mp4. Uid: 10192
+12-06 00:14:30.043  5118  7713 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-06 00:14:30.067  5118  7750 D CCodec  : allocate(c2.android.avc.encoder)
+12-06 00:14:30.106  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:14:30.115  5118  7750 I CCodec  : setting up 'default' as default (vendor) store
+12-06 00:14:30.116   480   881 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:30.117   480   881 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:30.117   480   881 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:30.117   480   881 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:30.120  5118  7750 I CCodec  : Created component [c2.android.avc.encoder]
+12-06 00:14:30.121  5118  7750 D CCodecConfig: read media type: video/avc
+12-06 00:14:30.122  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-06 00:14:30.122  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-06 00:14:30.123  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-06 00:14:30.123  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-06 00:14:30.124  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-06 00:14:30.124  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-06 00:14:30.124  5118  7750 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-06 00:14:30.125  5118  7750 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-06 00:14:30.125  5118  7750 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-06 00:14:30.125  5118  7750 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-06 00:14:30.125  5118  7750 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-06 00:14:30.125  5118  7750 D CCodecConfig: c2 config diff is Dict {
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-06 00:14:30.125  5118  7750 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-06 00:14:30.125  5118  7750 D CCodecConfig: }
+12-06 00:14:30.125  5118  7750 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:30.129  5118  7713 D VQApply : minquality by QP: inject video-qp-max=45
+12-06 00:14:30.129  5118  7713 D MediaCodec: shapeMediaFormat: deltas(5): AMessage(what = 0x00000000) = {
+12-06 00:14:30.129  5118  7713 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-06 00:14:30.129  5118  7713 D MediaCodec:     int32_t video-qp-max = 45
+12-06 00:14:30.129  5118  7713 D MediaCodec:     int32_t video-qp-i-max = 45
+12-06 00:14:30.129  5118  7713 D MediaCodec:     int32_t video-qp-p-max = 48
+12-06 00:14:30.129  5118  7713 D MediaCodec:     int32_t video-qp-b-max = 51
+12-06 00:14:30.129  5118  7713 D MediaCodec:   }
+12-06 00:14:30.129  5118  7749 D MediaCodec: flushMediametrics
+12-06 00:14:30.129  5118  7750 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-06 00:14:30.129  5118  7750 D CCodecConfig: no c2 equivalents for color-format
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for video-qp-max
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for video-qp-i-max
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for video-qp-p-max
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for video-qp-b-max
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for flags
+12-06 00:14:30.130  5118  7750 D CCodecConfig: no c2 equivalents for encoder
+12-06 00:14:30.136  5118  7750 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 4147200
+12-06 00:14:30.136  5118  7750 D CCodecConfig:   c2::float coded.frame-rate.value = 30
+12-06 00:14:30.136  5118  7750 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 2000000
+12-06 00:14:30.136  5118  7750 D CCodecConfig:   c2::u32 raw.size.height = 1080
+12-06 00:14:30.136  5118  7750 D CCodecConfig:   c2::u32 raw.size.width = 1920
+12-06 00:14:30.136  5118  7750 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:30.137  5118  7750 D CCodec  : encoding statistics level = 0
+12-06 00:14:30.137  5118  7750 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-06 00:14:30.137  5118  7750 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-range = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t height = 1080
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   string mime = "video/raw"
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t width = 1920
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t android._dataspace = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:30.137  5118  7750 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:30.137  5118  7750 D CCodec  : }
+12-06 00:14:30.137  5118  7750 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t bitrate = 4147200
+12-06 00:14:30.137  5118  7750 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-range = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t height = 1080
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t level = 4096
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t max-bitrate = 4147200
+12-06 00:14:30.137  5118  7750 D CCodec  :   string mime = "video/avc"
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t profile = 65536
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:30.137  5118  7750 D CCodec  :   int32_t width = 1920
+12-06 00:14:30.137  5118  7750 D CCodec  : }
+12-06 00:14:30.138  5118  7750 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-06 00:14:30.143  5118  7750 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-06 00:14:30.143  5118  7750 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t color-standard = 1
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t color-range = 2
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t color-transfer = 3
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t height = 1080
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:30.143  5118  7750 D CCodec  :   string mime = "video/raw"
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t width = 1920
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t android._dataspace = 260
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:30.143  5118  7750 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:30.143  5118  7750 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:30.143  5118  7750 D CCodec  : }
+12-06 00:14:30.147   399   497 D audioserver: FGS Logger Transaction failed
+12-06 00:14:30.147   399   497 D audioserver: -129
+12-06 00:14:30.148  5118  7750 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-06 00:14:30.148  5118  7750 D CCodec  : ISConfig not changed
+12-06 00:14:30.152  5118  7750 W Codec2Client: query -- param skipped: index = 1342179345.
+12-06 00:14:30.153  5118  7750 W Codec2Client: query -- param skipped: index = 2415921170.
+12-06 00:14:30.154  5118  7750 D CCodecBufferChannel: [c2.android.avc.encoder#800] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-06 00:14:30.156  5118  7750 I CCodecBufferChannel: [c2.android.avc.encoder#800] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-06 00:14:30.156  5118  7750 D CCodecBufferChannel: [c2.android.avc.encoder#800] Configured output block pool ids 27 => OK
+12-06 00:14:30.157   473   473 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-06 00:14:30.158  5118  7713 D MPEG4Writer: PreAllocation enabled
+12-06 00:14:30.167  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
+12-06 00:14:30.170  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
+12-06 00:14:30.177  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-06 00:14:30.210  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-06 00:14:30.309  5118  7713 D GraphicBufferSource: got buffer with new dataSpace #104
+12-06 00:14:30.309  5118  7713 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x2
+12-06 00:14:30.310   480  7751 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
+12-06 00:14:30.310   480  7751 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-06 00:14:30.310   480  7751 D C2SoftAvcEnc: Params width 1920 height 1080 level 41 colorFormat 0 bframes 0
+12-06 00:14:30.331   480  7751 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-06 00:14:30.343  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:30.346  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:30.368  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:30.507  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:30.509  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-11.png
+12-06 00:14:30.511   480   883 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7b31a099f598 cached: 0/0M, 0/0% in use; allocs: 121, 98% recycled; transfers: 120, 98% unfetched
+12-06 00:14:30.518  5118  7750 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-06 00:14:30.518  5118  7750 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 29  8d 68 07 80 22 7e 59 08  ....gB.).h.."~Y.
+12-06 00:14:30.518  5118  7750 D CCodecConfig:     00000010:  08 08 08 3c 22 11 a8 00  00 00 01 68 ce 01 a8 35  ...<"......h...5
+12-06 00:14:30.518  5118  7750 D CCodecConfig:     00000020:  c8                                                .
+12-06 00:14:30.518  5118  7750 D CCodecConfig:   }
+12-06 00:14:30.521  5118  7713 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-06 00:14:30.522  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:30.527  5118  7713 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-06 00:14:30.531  5118  7713 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-06 00:14:30.532  5118  7713 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-06 00:14:30.578  5118  7760 I MPEG4Writer: setStartTimestampUs: 0
+12-06 00:14:30.578  5118  7760 I MPEG4Writer: Earliest track starting time: 0
+12-06 00:14:30.660  5118  5258 D EGL_emulation: app_time_stats: avg=81.03ms min=6.35ms max=294.76ms count=14
+12-06 00:14:31.071  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-11.txt
+12-06 00:14:31.124  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:31.143  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-11.txt'.
+12-06 00:14:31.210  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 275 [CONTEXT service_id=218 ]
+12-06 00:14:31.294  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 133 uptime_millis: 133 exec_start_elapsed_seconds: 275 [CONTEXT service_id=218 ]
+12-06 00:14:31.352  5118  7713 D EGL_emulation: app_time_stats: avg=55.62ms min=10.41ms max=243.15ms count=18
+12-06 00:14:31.476  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:31.478  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:31.512  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:31.625  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:31.625  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:31.625  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:31.625  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:31.625  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:31.625  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:31.625  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:31.625  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:31.625  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:31.625  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:31.672  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:31.673  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-12.png
+12-06 00:14:31.676  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:31.807  5118  5258 D EGL_emulation: app_time_stats: avg=107.17ms min=21.12ms max=478.10ms count=10
+12-06 00:14:31.815  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-06 00:14:31.879  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 91 uptime_millis: 91 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-06 00:14:31.913  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-12.txt
+12-06 00:14:31.916  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:31.925  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-12.txt'.
+12-06 00:14:32.097  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-06 00:14:32.104  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-06 00:14:32.253  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:32.259  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:32.284  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:32.418  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:32.419  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-13.png
+12-06 00:14:32.419  5118  7713 D EGL_emulation: app_time_stats: avg=29.63ms min=10.68ms max=76.84ms count=27
+12-06 00:14:32.424  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:32.594  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-13.txt
+12-06 00:14:32.598  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:32.603  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-13.txt'.
+12-06 00:14:32.679  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:32.684  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:32.995  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:32.997  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:33.027  5118  5258 D EGL_emulation: app_time_stats: avg=610.26ms min=476.21ms max=744.31ms count=2
+12-06 00:14:33.033  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:33.086   343  1811 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 2914752
+12-06 00:14:33.108  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:33.108  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:33.108  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:33.108  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:33.108  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:33.108  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:33.109  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:33.109  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:33.109  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:33.109  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:33.147  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:33.147  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-14.png
+12-06 00:14:33.163  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:33.264  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:33.278  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:33.437  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-14.txt
+12-06 00:14:33.456  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:33.462  5118  7713 D EGL_emulation: app_time_stats: avg=22.01ms min=11.61ms max=59.10ms count=21
+12-06 00:14:33.468  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-14.txt'.
+12-06 00:14:33.502  2750  4323 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@a91218d [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.503  2750  2750 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-06 00:14:33.515  2750  4323 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.524  2750  4323 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-06 00:14:33.524  2750  4323 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-06 00:14:33.527  2750  4323 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-06 00:14:33.631  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:33.653  2750  7811 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 23]" ]
+12-06 00:14:33.654  2750  7811 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 11]" ]
+12-06 00:14:33.694  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 134 uptime_millis: 134 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-06 00:14:33.724  2750  7811 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-06 00:14:33.724  2750  7811 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-06 00:14:33.725  2750  4323 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.726  2750  4323 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.727  2750  4323 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.727  2750  4323 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-06 00:14:33.728  2750  4323 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-06 00:14:33.806  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:33.807  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:33.813   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:14:33.834  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:33.902  2750  7811 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-06 00:14:33.902  2750  7811 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-06 00:14:33.943  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:33.943  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-15.png
+12-06 00:14:33.945  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:33.965  2750  4323 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:33.971  1057  1485 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-06 00:14:33.972  1057  1485 D SmsNumberUtils: destAddr is not formatted.
+12-06 00:14:33.973  1057  1485 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-06 00:14:33.984  2750  4323 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-06 00:14:34.026  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 278 [CONTEXT service_id=218 ]
+12-06 00:14:34.035  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 278 [CONTEXT service_id=218 ]
+12-06 00:14:34.163  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-15.txt
+12-06 00:14:34.172  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:34.186  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-15.txt'.
+12-06 00:14:34.272  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 278 [CONTEXT service_id=218 ]
+12-06 00:14:34.285  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 278 [CONTEXT service_id=218 ]
+12-06 00:14:34.489  5118  5258 D EGL_emulation: app_time_stats: avg=487.27ms min=211.00ms max=655.98ms count=3
+12-06 00:14:34.492  2750  2750 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-06 00:14:34.493  5118  7713 D EGL_emulation: app_time_stats: avg=20.93ms min=11.90ms max=38.08ms count=25
+12-06 00:14:34.581  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:34.584  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:34.644  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:34.687  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:34.687  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:34.687  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:34.687  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:34.687  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:34.687  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:34.687  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:34.687  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:34.687  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:34.687  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:34.730  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:34.730  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-16.png
+12-06 00:14:34.741  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:34.847  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 279 [CONTEXT service_id=218 ]
+12-06 00:14:34.886  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 61 uptime_millis: 61 exec_start_elapsed_seconds: 279 [CONTEXT service_id=218 ]
+12-06 00:14:34.927  1809  2886 I WorkerManager: dispose()
+12-06 00:14:34.927  1809  2886 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-06 00:14:34.942  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-16.txt
+12-06 00:14:34.944  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:34.947  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-16.txt'.
+12-06 00:14:35.025  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 279 [CONTEXT service_id=218 ]
+12-06 00:14:35.041  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 279 [CONTEXT service_id=218 ]
+12-06 00:14:35.282  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:35.286  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:35.322  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:35.451  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:35.452  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-17.png
+12-06 00:14:35.454  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:35.467   523  2284 D ConnectivityService: requestNetwork for uid/pid:10128/2750 activeRequest: null callbackRequest: 157 [NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-06 00:14:35.469   523   768 D ConnectivityService: NetReassign [158 : null → 100] [c 0] [a 1] [i 1]
+12-06 00:14:35.470   523   761 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-06 00:14:35.470   523   761 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-06 00:14:35.470   523   761 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-06 00:14:35.470   523   761 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-06 00:14:35.471  2750  2750 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+12-06 00:14:35.471  2750  2895 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+12-06 00:14:35.472  2750  2895 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+12-06 00:14:35.480  6479  6479 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-06 00:14:35.480  6479  6479 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-06 00:14:35.502  6479  6479 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-06 00:14:35.502  6479  6479 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-06 00:14:35.507  6479  6479 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-06 00:14:35.507  6479  6570 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+12-06 00:14:35.507  6479  6570 E constellation: acwp: Stored private key deleted
+12-06 00:14:35.507  6479  6570 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-06 00:14:35.507  6479  6570 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:14:35.507  6479  6570 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-06 00:14:35.507  6479  6570 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-06 00:14:35.507  6479  6570 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-06 00:14:35.507  6479  6570 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-06 00:14:35.507  6479  6570 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-06 00:14:35.507  6479  6570 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-06 00:14:35.507  6479  6570 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-06 00:14:35.507  6479  6570 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 00:14:35.507  6479  6570 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 00:14:35.507  6479  6570 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-06 00:14:35.507  6479  6570 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: nkq: 5004:
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-06 00:14:35.508  2750  2866 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-06 00:14:35.514  2750  2895 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+12-06 00:14:35.515  2750  2865 I WM-WorkerWrapper: Worker result RETRY for Work [ id=c82f2bda-1a02-4685-bee5-dd6a57aaea4d, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-06 00:14:35.518   480  7751 D BufferPoolAccessor2.0: bufferpool2 0x7b31a09a2628 : 2(6220800 size) total buffers - 1(3110400 size) used buffers - 96/98 (recycle/alloc) - 3/98 (fetch/transfer)
+12-06 00:14:35.561  5118  7713 D EGL_emulation: app_time_stats: avg=31.12ms min=14.50ms max=99.03ms count=23
+12-06 00:14:35.636  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-17.txt
+12-06 00:14:35.639  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:35.642  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-17.txt'.
+12-06 00:14:35.711  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:35.727  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:35.812  5118  5258 D EGL_emulation: app_time_stats: avg=440.96ms min=154.11ms max=678.73ms count=3
+12-06 00:14:35.964   480   835 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-06 00:14:35.967  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:35.968  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:35.995  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:36.067  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:36.067  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:36.067  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:36.067  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:36.067  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:36.067  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:36.067  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:36.067  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:36.067  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:36.067  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:36.125  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:36.126  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-18.png
+12-06 00:14:36.129  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:36.187  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:36.190  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:36.309  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-18.txt
+12-06 00:14:36.311  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:36.317  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-18.txt'.
+12-06 00:14:36.442  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:36.458  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-06 00:14:36.577  5118  7713 D EGL_emulation: app_time_stats: avg=23.00ms min=10.26ms max=66.95ms count=26
+12-06 00:14:36.667  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:36.671  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:36.740  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:36.828  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:36.829  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-19.png
+12-06 00:14:36.831  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:36.978  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+12-06 00:14:36.991  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 78 uptime_millis: 78 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+12-06 00:14:37.010  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-19.txt
+12-06 00:14:37.013  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:37.037  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-19.txt'.
+12-06 00:14:37.109  5118  5258 D EGL_emulation: app_time_stats: avg=432.27ms min=182.19ms max=745.18ms count=3
+12-06 00:14:37.148  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+12-06 00:14:37.155  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+12-06 00:14:37.380  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:37.382  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:37.437  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:37.537  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:37.538  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:37.538  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:37.538  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:37.538  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:37.538  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:37.538  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:37.538  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:37.538  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:37.538  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:37.591  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:37.591  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-20.png
+12-06 00:14:37.597  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:37.660  5118  7713 D EGL_emulation: app_time_stats: avg=33.45ms min=9.97ms max=76.17ms count=23
+12-06 00:14:37.697  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:37.716  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:37.780  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-20.txt
+12-06 00:14:37.789  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:37.804  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-20.txt'.
+12-06 00:14:37.956  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:37.961  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:38.124  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:38.125  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:38.157  5118  5258 D EGL_emulation: app_time_stats: avg=523.66ms min=327.92ms max=719.40ms count=2
+12-06 00:14:38.157  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:38.256  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:38.257  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-21.png
+12-06 00:14:38.259  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:38.401  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-21.txt
+12-06 00:14:38.405  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:38.419  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-21.txt'.
+12-06 00:14:38.470  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:38.474  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 282 [CONTEXT service_id=218 ]
+12-06 00:14:38.603  5118  7713 E BufferQueueProducer: [GraphicBufferSource](id:13fe00000026,api:1,p:5118,c:5118) cancelBuffer: BufferQueue has been abandoned
+12-06 00:14:38.606  5118  7940 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:38.607   480  7752 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:38.607   480  7752 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:38.609  5118  7749 D MediaCodec: flushMediametrics
+12-06 00:14:38.610  5118  7749 D MediaCodec: flushMediametrics
+12-06 00:14:38.610  5118  7749 W MediaCodec: no metrics handle found
+12-06 00:14:38.613  5118  7713 D MPEG4Writer: reset()
+12-06 00:14:38.613  5118  7713 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:38.613  5118  7713 D MPEG4Writer: Video track source stopping
+12-06 00:14:38.613  5118  7713 D MPEG4Writer: Video track source stopped
+12-06 00:14:38.613  5118  7760 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-06 00:14:38.613  5118  7760 I MPEG4Writer: Received total/0-length (180/0) buffers and encoded 180 frames. - Video
+12-06 00:14:38.614  5118  7713 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-06 00:14:38.614  5118  7757 D MPEG4Writer: 0 chunks are written in the last batch
+12-06 00:14:38.614  5118  7713 D MPEG4Writer: WriterThread stopped. Status:0
+12-06 00:14:38.614  5118  7713 I MPEG4Writer: Adjust the moov start time from 0 us -> 0 us
+12-06 00:14:38.614  5118  7713 I MPEG4Writer: MOOV atom was written to the file
+12-06 00:14:38.614  5118  7713 D MPEG4Writer: release()
+12-06 00:14:38.614  5118  7713 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:416760 mOffset:1531 mMdatEndOffset:414596 diff:2164
+12-06 00:14:38.625  5118  7713 D MPEG4Writer: final fsync() takes 10 ms, file size 414596
+12-06 00:14:38.625  5118  7713 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-06 00:14:38.625  5118  7713 D MPEG4Writer: Top 5 write durations(microseconds): #1:38 #2:55 #3:68 #4:104 #5:183
+12-06 00:14:38.625  5118  7713 D MPEG4Writer: reset()
+12-06 00:14:38.625  5118  7713 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:38.625  5118  7713 E MPEG4Writer: Stop() called but track is not started or stopped
+12-06 00:14:38.655  1662  1678 D MediaProvider: Moving /storage/emulated/0/Movies/Telemet/.pending-1797120869-DJI_A_0001_D_overlay.mp4 to /storage/emulated/0/Movies/Telemet/DJI_A_0001_D_overlay.mp4
+12-06 00:14:38.676  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.679  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.685  5118  7713 I Telemet : Overlay video ready in 8 s: Movies/Telemet/DJI_A_0001_D_overlay.mp4
+12-06 00:14:38.690  5118  7713 I Telemet : Overlay video: DJI_A_0002_D_overlay.mp4 1920x1080, 5 s
+12-06 00:14:38.695  1662  1678 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:38.699  1662  1678 I MediaProvider: Open with lower FS for /storage/emulated/0/Movies/Telemet/.pending-1797120878-DJI_A_0002_D_overlay.mp4. Uid: 10192
+12-06 00:14:38.714  5118  7713 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-06 00:14:38.718  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.721  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.730  5118  7942 D CCodec  : allocate(c2.android.avc.encoder)
+12-06 00:14:38.731  5118  7942 I CCodec  : setting up 'default' as default (vendor) store
+12-06 00:14:38.732   480  7752 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:38.732   480  7752 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:38.732   480  7752 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:38.732   480  7752 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:38.733  5118  7942 I CCodec  : Created component [c2.android.avc.encoder]
+12-06 00:14:38.733  5118  7942 D CCodecConfig: read media type: video/avc
+12-06 00:14:38.735  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-06 00:14:38.735  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-06 00:14:38.735  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-06 00:14:38.735  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-06 00:14:38.736  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-06 00:14:38.736  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-06 00:14:38.736  5118  7942 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-06 00:14:38.737  5118  7942 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-06 00:14:38.737  5118  7942 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-06 00:14:38.738  5118  7942 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-06 00:14:38.738  5118  7942 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-06 00:14:38.739  5118  7942 D CCodecConfig: c2 config diff is Dict {
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-06 00:14:38.739  5118  7942 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-06 00:14:38.739  5118  7942 D CCodecConfig: }
+12-06 00:14:38.739  5118  7942 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:38.740  5118  7713 D VQApply : minquality by QP: inject video-qp-max=45
+12-06 00:14:38.740  5118  7713 D MediaCodec: shapeMediaFormat: deltas(5): AMessage(what = 0x00000000) = {
+12-06 00:14:38.740  5118  7713 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-06 00:14:38.740  5118  7713 D MediaCodec:     int32_t video-qp-max = 45
+12-06 00:14:38.740  5118  7713 D MediaCodec:     int32_t video-qp-i-max = 45
+12-06 00:14:38.740  5118  7713 D MediaCodec:     int32_t video-qp-p-max = 48
+12-06 00:14:38.740  5118  7713 D MediaCodec:     int32_t video-qp-b-max = 51
+12-06 00:14:38.740  5118  7713 D MediaCodec:   }
+12-06 00:14:38.740  5118  7941 D MediaCodec: flushMediametrics
+12-06 00:14:38.740  5118  7942 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for color-format
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for video-qp-max
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for video-qp-i-max
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for video-qp-p-max
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for video-qp-b-max
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for flags
+12-06 00:14:38.741  5118  7942 D CCodecConfig: no c2 equivalents for encoder
+12-06 00:14:38.742  5118  7942 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 4147200
+12-06 00:14:38.742  5118  7942 D CCodecConfig:   c2::float coded.frame-rate.value = 30
+12-06 00:14:38.742  5118  7942 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 2000000
+12-06 00:14:38.742  5118  7942 D CCodecConfig:   c2::u32 raw.size.height = 1080
+12-06 00:14:38.742  5118  7942 D CCodecConfig:   c2::u32 raw.size.width = 1920
+12-06 00:14:38.742  5118  7942 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:38.743  5118  7942 D CCodec  : encoding statistics level = 0
+12-06 00:14:38.743  5118  7942 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-06 00:14:38.743  5118  7942 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-range = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t height = 1080
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   string mime = "video/raw"
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t width = 1920
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t android._dataspace = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:38.743  5118  7942 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:38.743  5118  7942 D CCodec  : }
+12-06 00:14:38.743  5118  7942 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t bitrate = 4147200
+12-06 00:14:38.743  5118  7942 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-range = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t height = 1080
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t level = 4096
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t max-bitrate = 4147200
+12-06 00:14:38.743  5118  7942 D CCodec  :   string mime = "video/avc"
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t profile = 65536
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t width = 1920
+12-06 00:14:38.743  5118  7942 D CCodec  : }
+12-06 00:14:38.743  5118  7942 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-06 00:14:38.743  5118  7942 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-06 00:14:38.743  5118  7942 D CCodec  :   Rect crop(0, 0, 1919, 1079)
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-standard = 1
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-range = 2
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-transfer = 3
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t height = 1080
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   string mime = "video/raw"
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t width = 1920
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t android._dataspace = 260
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:38.743  5118  7942 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:38.743  5118  7942 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:38.743  5118  7942 D CCodec  : }
+12-06 00:14:38.744  5118  7942 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-06 00:14:38.744  5118  7942 D CCodec  : ISConfig not changed
+12-06 00:14:38.746  5118  7942 W Codec2Client: query -- param skipped: index = 1342179345.
+12-06 00:14:38.746  5118  7942 W Codec2Client: query -- param skipped: index = 2415921170.
+12-06 00:14:38.746  5118  7942 D CCodecBufferChannel: [c2.android.avc.encoder#656] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-06 00:14:38.747  5118  7942 I CCodecBufferChannel: [c2.android.avc.encoder#656] Created output block pool with allocatorID 16 => poolID 28 - OK
+12-06 00:14:38.747  5118  7942 D CCodecBufferChannel: [c2.android.avc.encoder#656] Configured output block pool ids 28 => OK
+12-06 00:14:38.748   473   503 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-06 00:14:38.748  5118  7713 D MPEG4Writer: PreAllocation enabled
+12-06 00:14:38.749  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:38.750  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:38.776  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:38.825  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:38.825  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:38.825  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:38.825  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:38.825  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:38.825  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:38.825  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:38.825  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:38.825  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:38.825  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:38.860  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:38.862  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-22.png
+12-06 00:14:38.864  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:38.931  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.933  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:38.971  5118  7713 D GraphicBufferSource: got buffer with new dataSpace #104
+12-06 00:14:38.973  5118  7713 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x2
+12-06 00:14:38.976   480  7943 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+12-06 00:14:38.976   480  7943 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-06 00:14:38.976   480  7943 D C2SoftAvcEnc: Params width 1920 height 1080 level 41 colorFormat 0 bframes 0
+12-06 00:14:39.009   480  7943 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-06 00:14:39.079  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-22.txt
+12-06 00:14:39.092  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:39.095  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-22.txt'.
+12-06 00:14:39.193  5118  7942 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-06 00:14:39.193  5118  7942 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 29  8d 68 07 80 22 7e 59 08  ....gB.).h.."~Y.
+12-06 00:14:39.193  5118  7942 D CCodecConfig:     00000010:  08 08 08 3c 22 11 a8 00  00 00 01 68 ce 01 a8 35  ...<"......h...5
+12-06 00:14:39.193  5118  7942 D CCodecConfig:     00000020:  c8                                                .
+12-06 00:14:39.193  5118  7942 D CCodecConfig:   }
+12-06 00:14:39.198  5118  7713 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-06 00:14:39.198  5118  7713 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-06 00:14:39.199  5118  7713 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-06 00:14:39.199  5118  7713 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-06 00:14:39.214  5118  7948 I MPEG4Writer: setStartTimestampUs: 0
+12-06 00:14:39.216  5118  7948 I MPEG4Writer: Earliest track starting time: 0
+12-06 00:14:39.338  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:39.365  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 80 uptime_millis: 80 exec_start_elapsed_seconds: 283 [CONTEXT service_id=218 ]
+12-06 00:14:39.495  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:39.498  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:39.557  5118  5258 D EGL_emulation: app_time_stats: avg=350.05ms min=158.56ms max=556.60ms count=4
+12-06 00:14:39.558  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:39.655  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:39.656  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-23.png
+12-06 00:14:39.659  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:39.821  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-23.txt
+12-06 00:14:39.839  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:39.878  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-23.txt'.
+12-06 00:14:40.042  5118  7713 D EGL_emulation: app_time_stats: avg=22.57ms min=11.85ms max=40.86ms count=32
+12-06 00:14:40.058  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 284 [CONTEXT service_id=218 ]
+12-06 00:14:40.085  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 88 uptime_millis: 88 exec_start_elapsed_seconds: 284 [CONTEXT service_id=218 ]
+12-06 00:14:40.199  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:40.201  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:40.243  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:40.299  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:40.299  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:40.299  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:40.299  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:40.299  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:40.299  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:40.299  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:40.299  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:40.299  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:40.299  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:40.352  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:40.352  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-24.png
+12-06 00:14:40.355  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:40.470  6479  6756 D TrafficStats: tagSocket(82) with statsTag=0x30001803, statsUid=-1
+12-06 00:14:40.520  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-24.txt
+12-06 00:14:40.531  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:40.539  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-24.txt'.
+12-06 00:14:40.763  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 285 [CONTEXT service_id=218 ]
+12-06 00:14:40.849  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:40.854  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:40.887  5118  5258 D EGL_emulation: app_time_stats: avg=443.07ms min=267.40ms max=643.94ms count=3
+12-06 00:14:40.888  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:40.907  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 112 uptime_millis: 112 exec_start_elapsed_seconds: 285 [CONTEXT service_id=218 ]
+12-06 00:14:40.996  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:40.997  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-25.png
+12-06 00:14:41.002  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:41.101  5118  7713 D EGL_emulation: app_time_stats: avg=31.28ms min=9.46ms max=81.41ms count=23
+12-06 00:14:41.173  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-25.txt
+12-06 00:14:41.176  1662  5356 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:41.183  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-25.txt'.
+12-06 00:14:41.458  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 285 [CONTEXT service_id=218 ]
+12-06 00:14:41.465  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 289 uptime_millis: 289 exec_start_elapsed_seconds: 285 [CONTEXT service_id=218 ]
+12-06 00:14:41.507  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:41.515  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:41.564  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:41.643  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:41.644  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:41.644  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:41.644  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:41.644  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:41.644  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:41.644  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:41.644  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:41.644  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:41.644  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:41.676  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:41.678  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-26.png
+12-06 00:14:41.681  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:41.697  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+12-06 00:14:41.704  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+12-06 00:14:41.852  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-26.txt
+12-06 00:14:41.855  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:41.862  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-26.txt'.
+12-06 00:14:41.963  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+12-06 00:14:41.966  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+12-06 00:14:42.118  5118  7713 D EGL_emulation: app_time_stats: avg=24.88ms min=9.90ms max=53.93ms count=27
+12-06 00:14:42.170  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:42.171  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:42.215  5118  5258 D EGL_emulation: app_time_stats: avg=442.63ms min=286.89ms max=651.70ms count=3
+12-06 00:14:42.216  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:42.366  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:42.367  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-27.png
+12-06 00:14:42.370  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:42.527  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-27.txt
+12-06 00:14:42.547  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:42.555  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-27.txt'.
+12-06 00:14:42.611  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:42.621  5118  5125 I ssisozx.telemet: Background concurrent copying GC freed 52967(2897KB) AllocSpace objects, 42(1852KB) LOS objects, 49% free, 5504KB/10MB, paused 39us,14us total 121.453ms
+12-06 00:14:42.636  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 48 uptime_millis: 48 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:42.901  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:42.903  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:42.940  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:43.030  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:43.030  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:43.030  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:43.030  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:43.030  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:43.030  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:43.030  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:43.030  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:43.030  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:43.030  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:43.072  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:43.073  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-28.png
+12-06 00:14:43.079  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:43.166  5118  7713 D EGL_emulation: app_time_stats: avg=29.31ms min=9.66ms max=89.30ms count=24
+12-06 00:14:43.175  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:43.179  6420  7239 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:43.265  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-28.txt
+12-06 00:14:43.269  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:43.272  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-28.txt'.
+12-06 00:14:43.349  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:43.352  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+12-06 00:14:43.585  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:43.586  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:43.632  5118  5258 D EGL_emulation: app_time_stats: avg=472.13ms min=328.42ms max=692.79ms count=3
+12-06 00:14:43.638  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:43.677  1662  1868 D PickerSyncController: syncAllMedia
+12-06 00:14:43.678  1662  1868 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-06 00:14:43.678  1662  1868 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-06 00:14:43.737  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:43.738  1662  1868 D PickerSyncController:    Latest ID/Gen=1407:6a54cbf0-045c-474b-9dc7-4516679fd948:external_primary/118
+12-06 00:14:43.738  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-29.png
+12-06 00:14:43.747  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:43.755  1662  1868 D PickerSyncController:    Cached ID/Gen=null/-1
+12-06 00:14:43.786  1662  1868 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_FULL, gen=0, latest=Bundle[{last_media_sync_generation=118, media_collection_id=1407:6a54cbf0-045c-474b-9dc7-4516679fd948:external_primary}]}
+12-06 00:14:43.814   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:14:43.823  6479  8055 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-06 00:14:43.834  1662  1868 I PickerSyncController: Executing SyncReset. isLocal: true. authority: com.android.providers.media.photopicker
+12-06 00:14:43.901  1662  1868 I PickerSyncController: SyncReset. isLocal:true. authority: com.android.providers.media.photopicker. result count: 0
+12-06 00:14:43.912  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-29.txt
+12-06 00:14:43.913  1662  1868 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-06 00:14:43.916  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:43.929  1662  1868 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{}]. Result count: 1. Cursor count: 1
+12-06 00:14:43.931  1662  1868 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-06 00:14:43.932  1662  1868 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-06 00:14:43.932  1662  1868 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-06 00:14:43.932  1662  1868 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-06 00:14:43.932  1662  1868 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-06 00:14:43.932  1662  1868 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-06 00:14:43.933  1662  1868 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-06 00:14:43.935  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-29.txt'.
+12-06 00:14:43.956  1662  1868 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-06 00:14:43.956  1662  1868 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-06 00:14:43.957  1662  1868 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-06 00:14:43.987   480   835 D BufferPoolAccessor2.0: bufferpool2 0x7b31a09a2628 : 0(0 size) total buffers - 0(0 size) used buffers - 179/181 (recycle/alloc) - 3/180 (fetch/transfer)
+12-06 00:14:43.987   480   835 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-06 00:14:44.088  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 288 [CONTEXT service_id=218 ]
+12-06 00:14:44.092   480  7943 D BufferPoolAccessor2.0: bufferpool2 0x7b31a09a2188 : 2(6220800 size) total buffers - 1(3110400 size) used buffers - 112/114 (recycle/alloc) - 3/114 (fetch/transfer)
+12-06 00:14:44.112  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 288 [CONTEXT service_id=218 ]
+12-06 00:14:44.172  5118  7713 D EGL_emulation: app_time_stats: avg=20.54ms min=11.28ms max=52.11ms count=26
+12-06 00:14:44.247  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:44.249  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:44.288  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:44.359  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:44.359  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:44.359  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:44.359  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:44.359  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:44.359  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:44.359  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:44.359  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:44.359  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:44.359  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:44.410  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:44.411  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-30.png
+12-06 00:14:44.413  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:44.574  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 288 [CONTEXT service_id=218 ]
+12-06 00:14:44.577  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-30.txt
+12-06 00:14:44.580  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:44.582  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-30.txt'.
+12-06 00:14:44.582  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 35 uptime_millis: 35 exec_start_elapsed_seconds: 288 [CONTEXT service_id=218 ]
+12-06 00:14:44.884  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:44.885  5118  5118 D DeviceCapture: Found 1 global views to redraw
+12-06 00:14:44.921  5118  5258 D EGL_emulation: app_time_stats: avg=429.69ms min=110.40ms max=634.22ms count=3
+12-06 00:14:44.928  5118  5118 I forceRedraw: FrameCommitCallback complete
+12-06 00:14:45.021  5118  5118 I DeviceCapture: got bitmap, returning
+12-06 00:14:45.021  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-op-error-31.png
+12-06 00:14:45.024  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:45.157  5118  5136 D FileTestStorage: openOutputFile from /sdcard/Android/media/io.github.avsessisozx.telemet/additional_test_output/view-hierarchy-31.txt
+12-06 00:14:45.161  1662  5339 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:45.163  5118  5136 W ViewHierarchyExceptionHandler: The complete view hierarchy is available in artifact file 'view-hierarchy-31.txt'.
+12-06 00:14:45.188  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+12-06 00:14:45.195  6420  7367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 67 uptime_millis: 67 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+12-06 00:14:45.256  5118  7713 E BufferQueueProducer: [GraphicBufferSource](id:13fe00000027,api:1,p:5118,c:5118) cancelBuffer: BufferQueue has been abandoned
+12-06 00:14:45.261  5118  7942 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:45.261   480  7752 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:45.261   480  7752 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:45.263  5118  7948 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-06 00:14:45.263  5118  7948 I MPEG4Writer: Received total/0-length (150/0) buffers and encoded 150 frames. - Video
+12-06 00:14:45.264  5118  7941 D MediaCodec: flushMediametrics
+12-06 00:14:45.265  5118  7941 D MediaCodec: flushMediametrics
+12-06 00:14:45.265  5118  7941 W MediaCodec: no metrics handle found
+12-06 00:14:45.268  5118  7713 D MPEG4Writer: reset()
+12-06 00:14:45.268  5118  7713 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:45.268  5118  7713 D MPEG4Writer: Video track source stopping
+12-06 00:14:45.269  5118  7713 D MPEG4Writer: Video track source stopped
+12-06 00:14:45.271  5118  7713 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-06 00:14:45.271  5118  7946 D MPEG4Writer: 0 chunks are written in the last batch
+12-06 00:14:45.272  5118  7713 D MPEG4Writer: WriterThread stopped. Status:0
+12-06 00:14:45.272  5118  7713 I MPEG4Writer: Adjust the moov start time from 0 us -> 0 us
+12-06 00:14:45.272  5118  7713 I MPEG4Writer: MOOV atom was written to the file
+12-06 00:14:45.272  5118  7713 D MPEG4Writer: release()
+12-06 00:14:45.272  5118  7713 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:375530 mOffset:1411 mMdatEndOffset:373486 diff:2044
+12-06 00:14:45.277  5118  7713 D MPEG4Writer: final fsync() takes 4 ms, file size 373486
+12-06 00:14:45.278  5118  7713 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-06 00:14:45.278  5118  7713 D MPEG4Writer: Top 5 write durations(microseconds): #1:34 #2:35 #3:37 #4:61 #5:94
+12-06 00:14:45.278  5118  7713 D MPEG4Writer: reset()
+12-06 00:14:45.278  5118  7713 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:45.278  5118  7713 E MPEG4Writer: Stop() called but track is not started or stopped
+12-06 00:14:45.295  1662  1677 D MediaProvider: Moving /storage/emulated/0/Movies/Telemet/.pending-1797120878-DJI_A_0002_D_overlay.mp4 to /storage/emulated/0/Movies/Telemet/DJI_A_0002_D_overlay.mp4
+12-06 00:14:45.318  5118  7713 I Telemet : Overlay video ready in 6 s: Movies/Telemet/DJI_A_0002_D_overlay.mp4
+12-06 00:14:45.323  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+12-06 00:14:45.327  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+12-06 00:14:45.441  5118  5118 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: a string containing "Ready in Movies/Telemet: 2"
+12-06 00:14:46.171  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:46.171  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:46.171  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:46.171  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:46.171  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:46.171  5106  5114 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-06 00:14:46.171  5106  5114 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-06 00:14:46.171  5106  5114 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-06 00:14:46.171  5106  5114 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-06 00:14:46.171  5106  5114 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-06 00:14:46.303  1662  2180 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:46.314  5118  5136 I TestRunner: finished: t11_videoMatch(io.github.avsessisozx.telemet.UiFlowTest)

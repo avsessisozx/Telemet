@@ -1,0 +1,269 @@
+12-06 00:14:21.362  5118  5136 I TestRunner: started: t10_overlayFrameAndEncoder(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:21.650  1662  2141 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:21.784  6420  6589 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 266 [CONTEXT service_id=218 ]
+12-06 00:14:21.799   523   532 I system_server: NativeAlloc concurrent copying GC freed 563864(22MB) AllocSpace objects, 33(736KB) LOS objects, 46% free, 27MB/51MB, paused 52us,60us total 513.199ms
+12-06 00:14:21.804  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 189 uptime_millis: 189 exec_start_elapsed_seconds: 266 [CONTEXT service_id=218 ]
+12-06 00:14:21.816   523   533 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.wm.ActivityRecord$$ExternalSyntheticLambda0
+12-06 00:14:21.816   523   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-06 00:14:21.821  1662  2547 W MediaProvider: isAppCloneUserPair for user 0: false
+12-06 00:14:21.838  5118  5136 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-06 00:14:21.852  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 266 [CONTEXT service_id=218 ]
+12-06 00:14:21.855  6420  6873 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 266 [CONTEXT service_id=218 ]
+12-06 00:14:21.870  5118  7561 D CCodec  : allocate(c2.android.avc.encoder)
+12-06 00:14:21.873  5118  7561 I Codec2Client: Available Codec2 services: "default" "software"
+12-06 00:14:21.883  5118  7561 I CCodec  : setting up 'default' as default (vendor) store
+12-06 00:14:21.912   480   882 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:21.912   480   882 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:21.913   480   882 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-06 00:14:21.913   480   882 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-06 00:14:21.918  5118  7561 I CCodec  : Created component [c2.android.avc.encoder]
+12-06 00:14:21.919  5118  7561 D CCodecConfig: read media type: video/avc
+12-06 00:14:21.920  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-06 00:14:21.920  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-06 00:14:21.920  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-06 00:14:21.921  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-06 00:14:21.921  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-06 00:14:21.921  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-06 00:14:21.921  5118  7561 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-06 00:14:21.922  5118  7561 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-06 00:14:21.922  5118  7561 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-06 00:14:21.922  5118  7561 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-06 00:14:21.926  5118  7561 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-06 00:14:21.927  5118  7561 D CCodecConfig: c2 config diff is Dict {
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-06 00:14:21.927  5118  7561 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-06 00:14:21.927  5118  7561 D CCodecConfig: }
+12-06 00:14:21.927  5118  7561 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:21.940  5118  5136 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp,0)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setFeatureValue(intra-refresh,0)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setFeatureValue(qp-bounds,0)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+12-06 00:14:21.940  5118  5136 D CodecProperties: setFeatureValue(_quality.target,1)
+12-06 00:14:21.940  5118  5136 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-06 00:14:21.940  5118  5136 D VQApply : raise bitrate: configured 1843200 to floor 2073600
+12-06 00:14:21.940  5118  5136 D VQApply : minquality by QP: inject video-qp-max=43
+12-06 00:14:21.940  5118  5136 D VQApply : minquality/target bitrate raised from 1843200 to 2073600 bps
+12-06 00:14:21.940  5118  5136 D MediaCodec: shapeMediaFormat: deltas(6): AMessage(what = 0x00000000) = {
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t bitrate = 2073600
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t video-qp-max = 43
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t video-qp-i-max = 43
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t video-qp-p-max = 46
+12-06 00:14:21.940  5118  5136 D MediaCodec:     int32_t video-qp-b-max = 49
+12-06 00:14:21.940  5118  5136 D MediaCodec:   }
+12-06 00:14:21.941  5118  7560 D MediaCodec: flushMediametrics
+12-06 00:14:21.942  5118  7561 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-06 00:14:21.942  5118  7561 D CCodecConfig: no c2 equivalents for color-format
+12-06 00:14:21.942  5118  7561 D CCodecConfig: no c2 equivalents for video-qp-max
+12-06 00:14:21.942  5118  7561 D CCodecConfig: no c2 equivalents for video-qp-i-max
+12-06 00:14:21.943  5118  7561 D CCodecConfig: no c2 equivalents for video-qp-p-max
+12-06 00:14:21.943  5118  7561 D CCodecConfig: no c2 equivalents for video-qp-b-max
+12-06 00:14:21.943  5118  7561 D CCodecConfig: no c2 equivalents for flags
+12-06 00:14:21.943  5118  7561 D CCodecConfig: no c2 equivalents for encoder
+12-06 00:14:21.943  5118  7561 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 2073600
+12-06 00:14:21.943  5118  7561 D CCodecConfig:   c2::float coded.frame-rate.value = 30
+12-06 00:14:21.943  5118  7561 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 2000000
+12-06 00:14:21.943  5118  7561 D CCodecConfig:   c2::u32 raw.size.height = 720
+12-06 00:14:21.943  5118  7561 D CCodecConfig:   c2::u32 raw.size.width = 1280
+12-06 00:14:21.944  5118  7561 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-06 00:14:21.945  5118  7561 D CCodec  : encoding statistics level = 0
+12-06 00:14:21.945  5118  7561 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-06 00:14:21.945  5118  7561 D CCodec  :   Rect crop(0, 0, 1279, 719)
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t color-range = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t height = 720
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   string mime = "video/raw"
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t width = 1280
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t android._dataspace = 0
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:21.945  5118  7561 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:21.945  5118  7561 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:21.945  5118  7561 D CCodec  : }
+12-06 00:14:21.946  5118  7561 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t bitrate = 2073600
+12-06 00:14:21.946  5118  7561 D CCodec  :   Rect crop(0, 0, 1279, 719)
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t color-standard = 0
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t color-range = 0
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t color-transfer = 0
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t height = 720
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t level = 4096
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t max-bitrate = 2073600
+12-06 00:14:21.946  5118  7561 D CCodec  :   string mime = "video/avc"
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t profile = 65536
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:21.946  5118  7561 D CCodec  :   int32_t width = 1280
+12-06 00:14:21.946  5118  7561 D CCodec  : }
+12-06 00:14:21.947  5118  7561 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-06 00:14:21.951  5118  7561 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-06 00:14:21.951  5118  7561 D CCodec  :   Rect crop(0, 0, 1279, 719)
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t color-standard = 1
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t color-range = 2
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t color-transfer = 3
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t frame-rate = 30
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t height = 720
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t intra-refresh-period = 0
+12-06 00:14:21.951  5118  7561 D CCodec  :   string mime = "video/raw"
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t video-qp-average = 0
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t width = 1280
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t android._dataspace = 260
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t using-sw-read-often = 1
+12-06 00:14:21.951  5118  7561 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t color-format = 2130708361
+12-06 00:14:21.951  5118  7561 D CCodec  :   int32_t android._color-format = 2130708361
+12-06 00:14:21.951  5118  7561 D CCodec  : }
+12-06 00:14:21.953  5118  7561 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-06 00:14:21.953  5118  7561 D CCodec  : ISConfig not changed
+12-06 00:14:21.954  5118  7561 W Codec2Client: query -- param skipped: index = 1342179345.
+12-06 00:14:21.954  5118  7561 W Codec2Client: query -- param skipped: index = 2415921170.
+12-06 00:14:21.954  5118  7561 D CCodecBufferChannel: [c2.android.avc.encoder#218] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-06 00:14:21.954  5118  7561 D C2Store : Using DMABUF Heaps
+12-06 00:14:21.957   523   934 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffa3d28 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-06 00:14:21.958  5118  7561 I CCodecBufferChannel: [c2.android.avc.encoder#218] Created output block pool with allocatorID 16 => poolID 26 - OK
+12-06 00:14:21.958  5118  7561 D CCodecBufferChannel: [c2.android.avc.encoder#218] Configured output block pool ids 26 => OK
+12-06 00:14:21.958   523   909 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffaced8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+12-06 00:14:21.958   473  3818 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: bufferpool2 0x7ecedff63818 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/36 (fetch/transfer)
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedff63818 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 36, 86% unfetched
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: bufferpool2 0x7ecedff5fe48 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/38 (fetch/transfer)
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedff5fe48 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 38, 87% unfetched
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: bufferpool2 0x7ecedff5f758 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-06 00:14:21.959   837  1310 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedff5f758 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-06 00:14:21.960  5118  5136 D MPEG4Writer: PreAllocation enabled
+12-06 00:14:21.961   523   909 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffaced8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+12-06 00:14:21.961   523   909 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffad128 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/34 (fetch/transfer)
+12-06 00:14:21.961   523   909 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffad128 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 34, 85% unfetched
+12-06 00:14:21.962   523   934 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffa3d28 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-06 00:14:21.962   523   626 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffa7258 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/34 (fetch/transfer)
+12-06 00:14:21.962   523   626 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffa7258 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 34, 82% unfetched
+12-06 00:14:21.963   523   934 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffab568 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/24 (fetch/transfer)
+12-06 00:14:21.965   523   934 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffab568 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 24, 79% unfetched
+12-06 00:14:21.965   523   934 D BufferPoolAccessor2.0: bufferpool2 0x7ecedffa1cc8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/26 (fetch/transfer)
+12-06 00:14:21.966   523   934 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7ecedffa1cc8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 26, 77% unfetched
+12-06 00:14:22.074  5118  5136 D GraphicBufferSource: got buffer with new dataSpace #104
+12-06 00:14:22.074  5118  5136 D C2OMXNode: dataspace changed to 0x104 pixel format: 0x2
+12-06 00:14:22.075   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-06 00:14:22.078   480  7566 D SimpleC2Component: Using output block pool with poolID 26 => got 26 - 0
+12-06 00:14:22.078   480  7566 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-06 00:14:22.081   480  7566 D C2SoftAvcEnc: Params width 1280 height 720 level 41 colorFormat 0 bframes 0
+12-06 00:14:22.099   480  7566 E C2SoftAvcEnc: Unable to set air params = 0x1ad
+12-06 00:14:22.112   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-06 00:14:22.113   480  7566 I Gralloc4: mapper 4.x is not supported
+12-06 00:14:22.193  5118  7561 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-06 00:14:22.193  5118  7561 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 29  8d 68 05 00 5b a4 20 20  ....gB.).h..[.
+12-06 00:14:22.193  5118  7561 D CCodecConfig:     00000010:  20 20 f0 88 46 a0 00 00  00 01 68 ce 01 a8 35 c8    ..F.....h...5.
+12-06 00:14:22.193  5118  7561 D CCodecConfig:   }
+12-06 00:14:22.196  5118  5136 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-06 00:14:22.196  5118  5136 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-06 00:14:22.197  5118  5136 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-06 00:14:22.197  5118  5136 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-06 00:14:22.198  5118  7571 I MPEG4Writer: setStartTimestampUs: 0
+12-06 00:14:22.198  5118  7571 I MPEG4Writer: Earliest track starting time: 0
+12-06 00:14:22.500  6479  7586 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-06 00:14:22.523  6479  7586 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-06 00:14:22.540  6479  7586 I GmsDebugLogger: [73] 1801
+12-06 00:14:22.545  6479  7586 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-06 00:14:22.545  6479  7586 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-06 00:14:22.562  6479  7586 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-06 00:14:22.563  6479  7586 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-06 00:14:22.567  6479  7584 W Vision  : Request for optional module download of ocr failed. Request again.
+12-06 00:14:22.567  6479  7584 W Vision  : Would have logged:
+12-06 00:14:22.567  6479  7584 W Vision  : # dsae@37884fe7
+12-06 00:14:22.567  6479  7584 I Vision  : Schedule retrying download ocr at 267013 with backoff 20 seconds
+12-06 00:14:23.092  5118  5136 D EGL_emulation: app_time_stats: avg=8.79ms min=4.69ms max=17.82ms count=69
+12-06 00:14:23.561  5118  5125 I ssisozx.telemet: NativeAlloc concurrent copying GC freed 60431(3581KB) AllocSpace objects, 42(2692KB) LOS objects, 49% free, 5148KB/10MB, paused 15us,14us total 123.671ms
+12-06 00:14:23.808   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-06 00:14:23.855   839  3607 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
+12-06 00:14:23.859   523   625 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-06 00:14:23.865  1057  1057 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-06 00:14:23.866  1057  1057 D CarrierSvcBindHelper: No carrier app for: 0
+12-06 00:14:23.867   837   913 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-06 00:14:23.868  1033  1033 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-06 00:14:23.868  1033  1033 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-06 00:14:23.869   837   837 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-06 00:14:23.871   837   913 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-06 00:14:23.871   837   913 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-06 00:14:23.871   837   913 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-06 00:14:23.880   837   913 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-06 00:14:23.885  1057  1363 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-06 00:14:23.912   837   913 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-06 00:14:23.921   837   913 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-06 00:14:23.922   837   913 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-06 00:14:23.922   837   913 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-06 00:14:23.923   837   913 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-06 00:14:23.923   837   913 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-06 00:14:23.932   523   550 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-06 00:14:23.935   523   550 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-06 00:14:23.939  3338  3338 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-06 00:14:23.940  3338  3799 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-06 00:14:23.940  3338  3799 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-06 00:14:23.991  1105  1888 D EGL_emulation: app_time_stats: avg=358.63ms min=26.30ms max=2572.29ms count=10
+12-06 00:14:24.019  5118  5136 E BufferQueueProducer: [GraphicBufferSource](id:13fe00000024,api:1,p:5118,c:5118) cancelBuffer: BufferQueue has been abandoned
+12-06 00:14:24.037  5118  5136 D MPEG4Writer: reset()
+12-06 00:14:24.037  5118  5136 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:24.037  5118  5136 D MPEG4Writer: Video track source stopping
+12-06 00:14:24.037  5118  5136 D MPEG4Writer: Video track source stopped
+12-06 00:14:24.038  5118  7571 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-06 00:14:24.038  5118  7571 I MPEG4Writer: Received total/0-length (120/0) buffers and encoded 120 frames. - Video
+12-06 00:14:24.039  5118  5136 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-06 00:14:24.039  5118  7569 D MPEG4Writer: 0 chunks are written in the last batch
+12-06 00:14:24.039  5118  5136 D MPEG4Writer: WriterThread stopped. Status:0
+12-06 00:14:24.039  5118  5136 I MPEG4Writer: Adjust the moov start time from 0 us -> 0 us
+12-06 00:14:24.039  5118  5136 I MPEG4Writer: MOOV atom was written to the file
+12-06 00:14:24.039  5118  5136 D MPEG4Writer: release()
+12-06 00:14:24.039  5118  5136 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:214337 mOffset:1286 mMdatEndOffset:212417 diff:1920
+12-06 00:14:24.045  5118  7561 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:24.047   480   881 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:24.050   480   881 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-06 00:14:24.051  5118  7560 D MediaCodec: flushMediametrics
+12-06 00:14:24.052  5118  7560 D MediaCodec: flushMediametrics
+12-06 00:14:24.052  5118  7560 W MediaCodec: no metrics handle found
+12-06 00:14:24.053  5118  5136 D MPEG4Writer: final fsync() takes 13 ms, file size 212417
+12-06 00:14:24.053  5118  5136 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-06 00:14:24.053  5118  5136 D MPEG4Writer: Top 5 write durations(microseconds): #1:35 #2:45 #3:47 #4:49 #5:82
+12-06 00:14:24.054  5118  5136 D MPEG4Writer: reset()
+12-06 00:14:24.054  5118  5136 D MPEG4Writer: Video track stopping. Stop source
+12-06 00:14:24.054  5118  5136 E MPEG4Writer: Stop() called but track is not started or stopped
+12-06 00:14:24.071   465   904 D MediaBufferGroup: creating MemoryDealer
+12-06 00:14:24.076  5118  5136 I Telemet : Overlay test: 120 frames, last pts 3966666 us, took 2227 ms, 212417 bytes
+12-06 00:14:24.076  5118  5136 I TestRunner: finished: t10_overlayFrameAndEncoder(io.github.avsessisozx.telemet.UiFlowTest)

@@ -1,0 +1,64 @@
+--------- beginning of main
+12-06 00:11:55.001 I/TestRunner( 5118): run started: 13 tests
+12-06 00:11:55.003 I/TestRunner( 5118): started: t01_firstLaunchSkipEverything(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:11:55.057 I/Telemet ( 5118): All app data cleared
+12-06 00:12:11.815 I/Telemet ( 5118): Setup finished
+12-06 00:12:14.832 I/TestRunner( 5118): finished: t01_firstLaunchSkipEverything(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:12:16.859 I/TestRunner( 5118): started: t02_permissionsGrantedNoOnboardingAgain(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:12:24.073 I/TestRunner( 5118): finished: t02_permissionsGrantedNoOnboardingAgain(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:12:25.931 I/TestRunner( 5118): started: t03_ridesListAndDetail(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:12:49.939 I/TestRunner( 5118): finished: t03_ridesListAndDetail(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:12:51.274 I/TestRunner( 5118): started: t04_settingsAndUnits(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:13:00.507 I/TestRunner( 5118): finished: t04_settingsAndUnits(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:13:02.024 I/TestRunner( 5118): started: t05_clearDataWithBackupAndRestore(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:13:11.977 I/Telemet ( 5118): Backup created: Downloads/Telemet/Backup/telemet-backup-20261206-001311.zip (87545 bytes)
+12-06 00:13:12.247 I/Telemet ( 5118): All app data cleared
+12-06 00:13:16.173 I/Telemet ( 5118): Backup restored: 2 rides, settings=true
+12-06 00:13:25.276 I/Telemet ( 5118): Setup finished
+12-06 00:13:26.677 I/TestRunner( 5118): finished: t05_clearDataWithBackupAndRestore(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:13:28.168 I/TestRunner( 5118): started: t06_languages(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:07.764 I/TestRunner( 5118): finished: t06_languages(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:09.011 I/TestRunner( 5118): started: t07_logScreen(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:11.731 I/TestRunner( 5118): finished: t07_logScreen(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:12.945 I/TestRunner( 5118): started: t08_upgradeWithPermissionsSkipsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:15.781 I/TestRunner( 5118): finished: t08_upgradeWithPermissionsSkipsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:17.401 I/TestRunner( 5118): started: t09_freshInstallShowsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:20.025 I/TestRunner( 5118): finished: t09_freshInstallShowsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:21.362 I/TestRunner( 5118): started: t10_overlayFrameAndEncoder(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:24.076 I/Telemet ( 5118): Overlay test: 120 frames, last pts 3966666 us, took 2227 ms, 212417 bytes
+12-06 00:14:24.076 I/TestRunner( 5118): finished: t10_overlayFrameAndEncoder(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:24.078 I/TestRunner( 5118): started: t11_videoMatch(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:25.047 I/Telemet ( 5118): Video match: 3 video(s) read
+12-06 00:14:25.053 I/Telemet ( 5118): Video match: time source FILE_UTC, offset 0 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:26.583 I/Telemet ( 5118): Video match: time source FILE_UTC, offset 1 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:26.900 I/Telemet ( 5118): Video match: time source FILE_UTC, offset 0 s, DJI_A_0001_D.MP4 100%, DJI_A_0002_D.MP4 100%, other.mp4 0%
+12-06 00:14:28.404 I/Telemet ( 5118): Video match: saved 4 file(s)
+12-06 00:14:29.685 I/Telemet ( 5118): Video match: saved 2 file(s)
+12-06 00:14:29.927 I/Telemet ( 5118): Overlay video: DJI_A_0001_D_overlay.mp4 1920x1080, 6 s
+12-06 00:14:38.685 I/Telemet ( 5118): Overlay video ready in 8 s: Movies/Telemet/DJI_A_0001_D_overlay.mp4
+12-06 00:14:38.690 I/Telemet ( 5118): Overlay video: DJI_A_0002_D_overlay.mp4 1920x1080, 5 s
+12-06 00:14:45.318 I/Telemet ( 5118): Overlay video ready in 6 s: Movies/Telemet/DJI_A_0002_D_overlay.mp4
+12-06 00:14:46.314 I/TestRunner( 5118): finished: t11_videoMatch(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:47.402 I/TestRunner( 5118): started: t12_newSettings(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:49.451 I/Telemet ( 5118): Automatic recording on
+12-06 00:14:53.230 I/TestRunner( 5118): finished: t12_newSettings(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:54.666 I/TestRunner( 5118): started: t13_gpsIssueWarning(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:14:56.437 I/Telemet ( 5118): Telemet started (version 0.1.29)
+12-06 00:14:56.443 I/Telemet ( 5118): GPS started
+12-06 00:14:56.447 I/Telemet ( 5118): Sensors: gyroscope yes, gravity yes, barometer yes
+12-06 00:14:56.450 I/Telemet ( 5118): Backup recording started: surus_20261206_001456
+12-06 00:14:56.477 I/Telemet ( 5118): Scan started (filtered)
+12-06 00:15:16.490 I/Telemet ( 5118): Camera not found, scanning again in 3 s
+12-06 00:15:19.502 I/Telemet ( 5118): Scan started (unfiltered)
+12-06 00:15:26.826 W/Telemet ( 5118): GPS problem: no data from the phone's GPS for 30 s (0 satellites visible). A mock-location app may still be selected in Developer options, or the system is blocking location.
+12-06 00:15:28.848 W/Telemet ( 5118): GPS problem: 6 satellites visible but no position yet. Go outdoors with a clear sky.
+12-06 00:15:32.144 I/Telemet ( 5118): Filled 36 s before the first GPS fix with the first position
+12-06 00:15:32.929 I/Telemet ( 5118): GPS problem cleared
+12-06 00:15:34.102 W/Telemet ( 5118): Location turned off! No GPS data will arrive.
+12-06 00:15:34.954 W/Telemet ( 5118): GPS problem: phone location is turned off
+12-06 00:15:35.927 W/Telemet ( 5118): GPS signal lost
+12-06 00:15:37.333 I/Telemet ( 5118): GPS stopped
+12-06 00:15:37.410 I/Telemet ( 5118): Ride saved: Downloads/Telemet/surus_20261206_001456.fit and .gpx (42 points, 0.0 km)
+12-06 00:15:37.418 I/Telemet ( 5118): Telemet stopped
+12-06 00:15:37.797 I/TestRunner( 5118): finished: t13_gpsIssueWarning(io.github.avsessisozx.telemet.UiFlowTest)
+12-06 00:15:39.207 I/TestRunner( 5118): run finished: 13 tests, 0 failed, 0 ignored
