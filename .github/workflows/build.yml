@@ -3,7 +3,10 @@ name: APK derle
 on:
   push:
     branches-ignore: [ci-screenshots]
+    # Yalnız belge değişince derleme ve sürüm yok.
+    paths-ignore: ['**.md', 'docs/**', '.github/repo-settings.json', '.github/workflows/repo-settings.yml']
   pull_request:
+    paths-ignore: ['**.md', 'docs/**', '.github/repo-settings.json', '.github/workflows/repo-settings.yml']
   workflow_dispatch:
 
 permissions:
@@ -12,10 +15,29 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       version: ${{ steps.apk.outputs.version }}
+      yayin: ${{ steps.degisti.outputs.yayin }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Uygulama kodu son sürümden beri değişmediyse yeni sürüm yayınlanmaz
+      # (ör. yalnız iş akışı ya da araç değiştiyse).
+      - name: Uygulama kodu son sürümden beri değişti mi
+        id: degisti
+        shell: bash
+        run: |
+          son=$(git tag -l 'v*' --sort=-v:refname | head -1)
+          if [ -z "$son" ] || ! git diff --quiet "$son" HEAD -- app gradle build.gradle.kts settings.gradle.kts gradle.properties gradlew gradlew.bat keystore; then
+            echo "yayin=true" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Sürüm::Uygulama kodu ${son:-ilk sürüm} sonrasında değişti; main'de yeni sürüm yayınlanır."
+          else
+            echo "yayin=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Sürüm yok::Uygulama kodu $son sürümünden beri değişmedi; yeni sürüm yayınlanmaz."
+          fi
 
       - name: Java 17
         uses: actions/setup-java@v4
@@ -142,8 +164,9 @@ jobs:
 
   release:
     needs: [build, ui-test]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.yayin == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/download-artifact@v4
         with:
