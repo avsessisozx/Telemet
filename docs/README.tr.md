@@ -8,6 +8,8 @@
 
 ---
 
+> ⬇️ **İndir:** [Android (APK)](https://github.com/avsessisozx/Telemet/releases/latest)
+
 DJI Osmo Action kameralar videoya hız, rota ve yükseklik verisini ancak DJI'nin **GPS Bluetooth kumandası** bağlıyken yazabiliyor. Telemet, telefonunu bu kumandaya dönüştürür: kameraya Bluetooth ile bağlanır, telefonun GPS'ini saniyede 10 kez gönderir, kamera da veriyi doğrudan video dosyasına yazar. Videoyu **DJI Mimo** ya da **DJI Studio**'da açıp hız/rota/yükseklik panosunu eklemen yeterli. FIT dönüştürme ya da ek cihaz gerekmez. Motosiklet için yapıldı; bisiklet, araba ve yürüyüşte de aynı şekilde çalışır.
 
 ## Özellikler
